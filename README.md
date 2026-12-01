@@ -1,6 +1,6 @@
 # Appunti per l'esame di Diritto — Lingue per il turismo e il commercio internazionale (UniVR)
 
-Dispense **non ufficiali**, scritte a partire dagli appunti delle lezioni e non riviste dal docente. Il corso è in tre parti: per ora ci sono i capitoli 1–6 della Parte 1.
+Dispense **non ufficiali**, scritte a partire dagli appunti delle lezioni e non riviste dal docente. Il corso è in tre parti: per ora ci sono i capitoli 1–16 della Parte 1.
 
 Per scaricare tutto: **Code → Download ZIP**.
 

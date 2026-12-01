@@ -828,3 +828,1352 @@ Dove ritrovi questi concetti.
 #### Domanda 5 — Quali sono le categorie di beni pubblici?
 
 **Risposta:** I beni pubblici appartengono a un ente pubblico: Stato, Regioni, Province, Comuni. I beni demaniali sono indisponibili: un privato non può comprarli, come le spiagge, le coste e i tratti di mare; il Comune può però concedere un tratto di spiaggia a chi installa ombrelloni e lettini, che paga la concessione ma non diventa proprietario. Ci sono anche beni demaniali artificiali, come autostrade e ferrovie, dati in concessione per la gestione. Il patrimonio indisponibile, come le foreste, non può essere liberamente dei privati, ma una legge può declassificarlo. Il patrimonio disponibile, come l'immobile del Comune per i suoi uffici, si può vendere o affittare, salvo i beni di rilevanza storico-artistica. [P1.01 pp. 21–22]
+
+## Cap. 7 — La proprietà e gli altri diritti reali
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Diritti reali | Diritti sulle cose (dal latino *res*); sono 7 e a numero chiuso. | par. 7.1 |
+| Diritti reali minori | I sei diritti reali diversi dalla proprietà: limitano le facoltà del proprietario. | par. 7.1 |
+| Proprietà (art. 832 c.c.) | Diritto di godere e disporre delle cose in modo pieno ed esclusivo, nei limiti e con gli obblighi stabiliti dall'ordinamento. | par. 7.2 |
+| Frutti naturali e civili | Naturali: ciò che la cosa produce (mele, uva); civili: il denaro ricevuto per il godimento dato ad altri (il canone). | par. 7.2 |
+| Atti emulativi (art. 833 c.c.) | Atti che non hanno altro scopo che nuocere o recare molestia ad altri: sono vietati. | par. 7.3 |
+| Superficie | Diritto di costruire sul terreno di un altro e diventare proprietario della costruzione. | par. 7.4 |
+| Enfiteusi | Diritto di godere e disporre di un fondo agricolo (con gli obblighi del punto 20). | par. 7.4 |
+| Usufrutto | Diritto di usare un bene e trarne i frutti, anche affittandolo, senza distruggerlo né rovinarlo. | par. 7.4 |
+| Nuda proprietà | La proprietà di chi ha dato l'usufrutto: può vendere, ma ha perso il godimento finché dura l'usufrutto. | par. 7.4 |
+| Uso | Diritto di utilizzare il bene, meno ampio dell'usufrutto. | par. 7.4 |
+| Abitazione | Diritto di abitare un immobile di un altro. | par. 7.4 |
+| Servitù | Diritto tra fondi: il fondo dominante ne beneficia, il fondo servente la sopporta (es. il passaggio). | par. 7.4 |
+| Diritto di credito | Diritto verso una persona determinata, che nasce da un rapporto obbligatorio (es. la locazione). | par. 7.6 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Diritti reali | proprietà · superficie · enfiteusi · usufrutto · uso · abitazione · servitù | numero chiuso: solo quelli previsti dalla legge | par. 7.1 |
+| Caratteri della proprietà | pienezza · esclusività | tutte le facoltà; poter escludere gli altri | par. 7.2 |
+| Frutti | naturali · civili | prodotti dalla cosa o denaro ricevuto per il suo godimento | par. 7.2 |
+| Fondi nella servitù | dominante · servente | chi ne beneficia e chi la sopporta | par. 7.4 |
+| Diritti | reali · di credito | sulla cosa (segue il bene) o verso una persona (nasce da un rapporto obbligatorio) | par. 7.6 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 832 c.c. | la proprietà: godere e disporre in modo pieno ed esclusivo, nei limiti dell'ordinamento | par. 7.2 |
+| Art. 833 c.c. | il divieto degli atti emulativi | par. 7.3 |
+
+Solo nelle Note del tutor: art. 42 Cost.; artt. 952, 979, 1021, 1022, 1024, 1027, 1051, 1599 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| Il computer e l'appartamento | le facoltà del proprietario; il canone è un frutto civile | par. 7.2 |
+| Mele, pere, uva; il canone d'affitto | frutti naturali e civili | par. 7.2 |
+| Il barbecue sotto la finestra del vicino | l'atto emulativo, abuso del diritto | par. 7.3 |
+| L'appartamento con l'usufrutto alla moglie, poi venduto | l'usufrutto segue la cosa; conta l'età dell'usufruttuario | par. 7.4 |
+| Il diritto di abitazione alla moglie | resiste alla vendita della casa | par. 7.4 |
+| Il terreno A che attraversa il terreno B | servitù di passaggio, fondo intercluso, fondo dominante e servente | par. 7.4 |
+| Abitazione e affitto | diritto reale e diritto di credito | par. 7.6 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Proprietà come diritto assoluto | Cap. 2 | presupposto |
+| Beni, mobili e immobili | Cap. 6 | presupposto: sono l'oggetto dei diritti reali |
+| Possesso e acquisto della proprietà | Cap. 8 | conseguenza |
+| Diritti di credito, obbligazioni | Capp. 9–12 | alternativa: il rapporto tra persone |
+| Pegno e ipoteca (punto 19) | Cap. 17, par. 17.10 | collegamento: diritti reali di garanzia |
+
+### Schema riepilogativo
+
+```schema
+🔑 CAP. 7 — PROPRIETÀ E DIRITTI REALI
+  1. I diritti reali
+    7.1 Diritti sulle cose: 7, a numero chiuso
+    7.1 Proprietà + 6 diritti reali minori
+  2. La proprietà
+    7.2 Godere e disporre in modo pieno ed esclusivo (art. 832)
+    7.2 Frutti naturali e civili
+    7.3 Limiti: atti emulativi (art. 833), abuso del diritto
+  3. I diritti reali minori
+    7.4 Superficie, enfiteusi, usufrutto, uso, abitazione, servitù
+    7.5 Limitano la proprietà e seguono la cosa
+  4. Reale o di credito
+    7.6 Abitazione (segue il bene) e locazione (fino alla scadenza)
+```
+
+### Da memorizzare
+
+1. ==I diritti reali sono 7 e a numero chiuso: proprietà, superficie, enfiteusi, usufrutto, uso, abitazione, servitù.==
+2. ==Proprietà = godere e disporre in modo pieno ed esclusivo, nei limiti dell'ordinamento (art. 832).==
+3. Atto emulativo = l'unico scopo è nuocere o dare molestia ad altri (art. 833).
+4. Usufrutto: usare e trarre i frutti, anche affittando; il nudo proprietario può vendere; alla fine la proprietà si riespande.
+5. Uso: meno dell'usufrutto, solo utilizzare il bene. Abitazione: abitare la casa di un altro.
+6. Servitù: fondo dominante e fondo servente; il fondo intercluso può chiederla al giudice.
+7. ==I diritti reali seguono la cosa; il diritto di credito nasce da un rapporto tra persone.==
+
+**Trappole:** «reale» vuol dire «sulla cosa», non «vero» · un atto che dà fastidio non è emulativo se ha anche un altro scopo · l'affitto non è un diritto reale · pegno e ipoteca sono diritti reali di garanzia (punto 19).
+
+### Domande d'esame
+
+#### Domanda 1 — Che cosa sono i diritti reali e quanti sono?
+
+**Risposta:** I diritti reali sono diritti sulle cose: il nome viene dal latino *res*, «cosa». Nel nostro ordinamento sono 7 e costituiscono un numero chiuso: proprietà, superficie, enfiteusi, usufrutto, uso, abitazione e servitù. La proprietà è il principale ed è tutelata dalla Costituzione; gli altri si chiamano diritti reali minori perché, quando vengono costituiti su un bene, limitano le facoltà del proprietario. Esistono poi i diritti reali di garanzia, pegno e ipoteca. [P1.01 p. 22]
+
+#### Domanda 2 — Che cos'è la proprietà e quali limiti ha?
+
+**Risposta:** Per l'art. 832 c.c. il proprietario ha il diritto di godere e disporre delle cose in modo pieno ed esclusivo, entro i limiti e con l'osservanza degli obblighi stabiliti dall'ordinamento. Pieno vuol dire che può esercitare tutte le facoltà: usare il bene, prestarlo, affittarlo, regalarlo, anche distruggerlo; esclusivo vuol dire che può impedire agli altri di usarlo contro la sua volontà. Ma non può usare il suo diritto al solo scopo di danneggiare altri: l'art. 833 vieta gli atti emulativi, come il barbecue costruito solo per dispetto sotto la finestra del vicino; più in generale si parla di abuso del diritto. [P1.01 pp. 22–23]
+
+#### Domanda 3 — Che cos'è l'usufrutto e che cosa succede se il nudo proprietario vende il bene?
+
+**Risposta:** L'usufrutto è uno dei diritti reali più ampi: l'usufruttuario può usare il bene e goderne, per esempio abitare l'appartamento o darlo in locazione incassando i frutti civili, ma non può distruggerlo né rovinarlo. Il proprietario diventa nudo proprietario: conserva la proprietà e può vendere il bene, ma chi lo compra lo compra gravato dall'usufrutto e non può eliminarlo, perché il diritto reale segue la cosa. Per questo all'acquirente interessa l'età dell'usufruttuario. Quando l'usufrutto cessa, la proprietà si riespande. [P1.01 pp. 23–24]
+
+#### Domanda 4 — Che differenza c'è tra usufrutto, uso e abitazione?
+
+**Risposta:** L'usufrutto permette di usare il bene e di trarne i frutti, anche affittandolo. L'uso è meno ampio: il titolare può solo utilizzare il bene secondo il diritto che gli è stato attribuito. L'abitazione riguarda gli immobili ed è il diritto di abitare la casa di un altro. Tutti e tre sono diritti reali: se il bene viene venduto, chi lo compra deve rispettarli. [P1.01 pp. 23–24]
+
+#### Domanda 5 — Che cos'è una servitù?
+
+**Risposta:** Le servitù riguardano di solito i fondi. La più semplice è la servitù di passaggio: se il terreno A è circondato da altri terreni e per arrivare alla strada pubblica bisogna attraversare il terreno B, il proprietario di A può avere il diritto di passare su B. Se il fondo è intercluso, cioè non c'è altra uscita, può chiedere al giudice di riconoscerla. Il fondo che ne beneficia è il dominante, quello che la sopporta il servente. Ci sono anche servitù di sopraelevazione o per le tubazioni dell'acqua e dell'elettricità. Chi compra il fondo servente deve continuare a rispettarla. [P1.01 p. 24]
+
+#### Domanda 6 — Che differenza c'è tra il diritto di abitazione e l'affitto?
+
+**Risposta:** Il diritto di abitazione è un diritto reale, cioè sulla cosa: se il proprietario vende l'appartamento, il diritto resta sul bene e chi compra deve rispettarlo. Con la locazione invece l'inquilino non ha un diritto reale ma un diritto di credito, che nasce dal contratto: può pretendere di usare l'appartamento, e il proprietario può pretendere il canone. Se il proprietario vende, l'acquirente deve rispettare la locazione fino alla scadenza, poi può non rinnovarla. [P1.01 p. 27]
+
+## Cap. 8 — Il possesso e i modi di acquisto della proprietà
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Possesso (art. 1140 c.c.) | Il potere sulla cosa che si manifesta in un'attività corrispondente all'esercizio della proprietà o di altro diritto reale. | par. 8.1 |
+| Detenzione | Avere la disponibilità materiale della cosa sapendo che appartiene a un altro (l'inquilino). | par. 8.2 |
+| *Animus possidendi* | L'elemento soggettivo del possesso: la convinzione di essere proprietario e il comportarsi come tale. | par. 8.2 |
+| Acquisto a titolo derivativo | Si acquista con un atto del precedente proprietario (contratto, successione): il bene arriva con i suoi pesi. | par. 8.5 |
+| Acquisto a titolo originario | Si acquista indipendentemente dal precedente proprietario: il bene arriva libero dai pesi. | par. 8.5 |
+| Occupazione (art. 923 c.c.) | Acquisto delle cose mobili di nessuno, come la cosa abbandonata. | par. 8.6 |
+| Accessione (art. 934 c.c.) | Un bene diventa parte di un altro: ciò che sta sopra o sotto il suolo è del proprietario del suolo. | par. 8.7 |
+| Possesso vale titolo (art. 1153 c.c.) | Chi riceve un bene mobile da chi non è proprietario ne diventa proprietario, se è in buona fede alla consegna e ha un titolo idoneo. | par. 8.8 |
+| Buona fede | Essere convinti di acquistare legittimamente, senza sapere che chi vende non è proprietario. | par. 8.8 |
+| Usucapione (art. 1158 c.c.) | Acquisto della proprietà o di un altro diritto reale con il possesso prolungato nel tempo (20 anni per gli immobili). | par. 8.9 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Situazioni sulla cosa | proprietà · possesso · detenzione | diritto, potere di fatto da proprietario, avere la cosa sapendo che è di altri | par. 8.1 e 8.2 |
+| Requisiti del possesso | disponibilità materiale · *animus possidendi* | elemento oggettivo e soggettivo | par. 8.2 |
+| Modi di acquisto (art. 922) | occupazione · invenzione · accessione · specificazione · unione o commistione · usucapione · contratto · successione a causa di morte · altri modi di legge | l'elenco del codice | par. 8.5 |
+| Categorie di acquisto | a titolo derivativo · a titolo originario | dipende o no dal diritto del precedente proprietario | par. 8.5 |
+| Cose trovate | abbandonata · smarrita | si può occupare o va restituita | par. 8.6 |
+| Usucapione degli immobili | ordinaria (20 anni) · abbreviata (10 anni dalla trascrizione) | buona fede, titolo idoneo e trascrizione | par. 8.9 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 922 c.c. | l'elenco dei modi di acquisto della proprietà | par. 8.5 |
+| Art. 923 c.c. | l'occupazione delle cose mobili di nessuno, anche animali di caccia e pesca | par. 8.6 |
+| Art. 934 c.c. | piantagioni, costruzioni e opere sopra o sotto il suolo sono del proprietario del suolo | par. 8.7 |
+| Art. 1140 c.c. | la definizione di possesso | par. 8.1 |
+| Art. 1153 c.c. | il possesso vale titolo: buona fede alla consegna e titolo idoneo | par. 8.8 |
+| Art. 1158 c.c. | usucapione di immobili e diritti reali di godimento con 20 anni di possesso continuato | par. 8.9 |
+
+Solo nelle Note del tutor: artt. 927, 929, 930, 932, 1159, 1161, 1163, 1168 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| Il computer comprato e tenuto con sé | di solito proprietario e possessore coincidono | par. 8.1 |
+| L'inquilino (il conduttore) | è un detentore | par. 8.2 |
+| Il ladro | negli appunti detentore; per il professore, a voce, possessore di mala fede (punto 2) | par. 8.2 |
+| L'orto e le rose sul terreno del vicino, il geometra, la recinzione notturna | il possesso è tutelato: serve il giudice | par. 8.3 |
+| L'immobile venduto con l'usufrutto | acquisto derivativo: il bene arriva con i pesi | par. 8.5 |
+| L'oggetto trovato per strada | cosa smarrita, non abbandonata | par. 8.6 |
+| Il capanno sul terreno altrui; la vernice del vicino; il fondo lungo il torrente | accessione, unione, alluvione | par. 8.7 |
+| Il computer o il telefono rubati e rivenduti; il telefono comprato a rate | possesso vale titolo, acquisto libero dai pesi | par. 8.8 |
+| Il passaggio sul terreno altrui; la striscia di terreno del vicino | usucapione di una servitù e della proprietà | par. 8.9 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| I diritti reali seguono la cosa | Cap. 7, par. 7.5 | presupposto dell'acquisto derivativo |
+| Servitù di passaggio, fondo intercluso | Cap. 7, par. 7.4 | collegamento: si può anche usucapire |
+| Fauna selvatica, patrimonio indisponibile | Cap. 6, par. 6.8 | collegamento |
+| Il contratto come modo di acquisto | Capp. 13–16 | conseguenza: il modo più importante |
+| La vendita a rate | Capp. 14 e 19 (punto 21) | collegamento |
+| Diritti di credito | Cap. 9 | alternativa: dai diritti reali alle obbligazioni |
+
+### Schema riepilogativo
+
+```schema
+🗝️ CAP. 8 — POSSESSO E ACQUISTO DELLA PROPRIETÀ
+  1. Il possesso
+    8.1 Potere sulla cosa da proprietario (art. 1140)
+    8.2 Disponibilità materiale + animus possidendi; il detentore
+    8.3 Il confine: il possesso è tutelato, serve il giudice
+    8.4 Tutelato e porta alla proprietà
+  2. I modi di acquisto
+    8.5 Elenco dell'art. 922; derivativo e originario
+    8.6 Occupazione: abbandonata sì, smarrita no
+    8.7 Accessione, unione, specificazione, alluvione (marginali)
+  3. Dal possesso alla proprietà
+    8.8 Possesso vale titolo: mobili, buona fede, titolo idoneo
+    8.9 Usucapione: 20 anni, o 10 nella forma breve
+```
+
+### Da memorizzare
+
+1. ==Possesso ≠ proprietà: il possesso è il potere di fatto sulla cosa, comportandosi da proprietario (art. 1140).==
+2. Possesso = disponibilità materiale + *animus possidendi*; il detentore (l'inquilino) sa che la cosa è di altri.
+3. Il possesso è tutelato: il proprietario non può farsi giustizia da solo.
+4. ==Derivativo: il bene arriva con i pesi. Originario: arriva libero.==
+5. La cosa abbandonata si occupa; quella smarrita va restituita o consegnata al sindaco (un anno dalla pubblicazione).
+6. ==Possesso vale titolo (art. 1153): solo mobili, buona fede alla consegna, titolo idoneo.==
+7. ==Usucapione (art. 1158): 20 anni per gli immobili; 10 dalla trascrizione con buona fede e titolo idoneo.==
+
+**Trappole:** il ladro è possessore di mala fede, non detentore (punto 2) · il ladro non acquista con il possesso vale titolo: acquista chi compra da lui in buona fede · il possesso vale titolo non vale per gli immobili · l'usucapione vale anche per le servitù e gli altri diritti reali.
+
+### Domande d'esame
+
+#### Domanda 1 — Che differenza c'è tra proprietà, possesso e detenzione?
+
+**Risposta:** La proprietà è il diritto sulla cosa; il possesso, per l'art. 1140 c.c., è il potere sulla cosa che si manifesta in un'attività corrispondente all'esercizio della proprietà o di un altro diritto reale. Di solito coincidono, ma non sempre. Il possesso richiede due elementi: la disponibilità materiale del bene, elemento oggettivo, e l'*animus possidendi*, cioè la convinzione di essere proprietario e il comportarsi come tale, elemento soggettivo. Il detentore invece ha la cosa ma sa che appartiene a un altro, come l'inquilino che abita l'appartamento in base a un contratto. Il ladro, come ha chiarito il professore, è possessore di mala fede. [P1.01 pp. 25, 27–28]
+
+#### Domanda 2 — Perché il possesso è importante?
+
+**Risposta:** Per due ragioni. Primo, è tutelato: nel caso del confine, chi coltiva da anni l'orto su una striscia del vicino, convinto che sia sua, è possessore, e il vicino non può costruire di notte una recinzione, ma deve far accertare dal giudice la sua proprietà. Secondo, il possesso può portare all'acquisto della proprietà: con il possesso vale titolo per i beni mobili e con l'usucapione, cioè il possesso prolungato nel tempo. In entrambi i casi l'acquisto è a titolo originario. [P1.01 pp. 26–27]
+
+#### Domanda 3 — Quali sono i modi di acquisto della proprietà?
+
+**Risposta:** L'art. 922 c.c. li elenca: occupazione, invenzione, accessione, specificazione, unione o commistione, usucapione, contratto, successione a causa di morte e gli altri modi stabiliti dalla legge. Si dividono in due categorie. L'acquisto a titolo derivativo avviene con un atto del precedente proprietario, come il contratto o la successione: il bene arriva nella situazione in cui era, con i suoi pesi, per esempio l'usufrutto. L'acquisto a titolo originario avviene indipendentemente dal precedente proprietario e il bene arriva libero dai pesi: sono originari occupazione, invenzione, accessione, specificazione, unione o commistione, usucapione e possesso vale titolo. [P1.01 pp. 28–30]
+
+#### Domanda 4 — Se trovo un oggetto per strada, posso tenerlo?
+
+**Risposta:** Dipende. Una cosa abbandonata si può acquistare per occupazione (art. 923), a titolo originario. Una cosa smarrita no: chi la trova deve restituirla al proprietario o, se non lo conosce, consegnarla senza ritardo al sindaco, dicendo come l'ha trovata. Il sindaco la pubblica all'albo pretorio del Comune; se passa un anno dall'ultimo giorno di pubblicazione senza che il proprietario la reclami, diventa di chi l'ha trovata, che sostiene le spese, anche di conservazione. [P1.01 p. 29]
+
+#### Domanda 5 — Che cos'è il possesso vale titolo?
+
+**Risposta:** È la regola dell'art. 1153 c.c.: chi riceve beni mobili da chi non ne è proprietario ne acquista la proprietà mediante il possesso, purché sia in buona fede al momento della consegna e ci sia un titolo idoneo al trasferimento. Per esempio, chi compra un telefono rubato da un ladro che gli dice di averlo comprato e mai usato, senza sapere del furto, ne diventa proprietario. La buona fede manca se c'è un sospetto concreto che il bene non sia del venditore. L'acquisto è a titolo originario, libero dai pesi, e vale solo per i beni mobili: per gli immobili serve la trascrizione. [P1.01 pp. 26–27, 30–31]
+
+#### Domanda 6 — Che cos'è l'usucapione?
+
+**Risposta:** È l'acquisto della proprietà, o di un altro diritto reale, con il possesso prolungato nel tempo. Per l'art. 1158 c.c. la proprietà degli immobili e gli altri diritti reali di godimento si acquistano con il possesso continuato per vent'anni; esiste una forma più breve, di dieci anni dalla trascrizione, se ci sono buona fede, titolo idoneo e trascrizione. Per i beni mobili i termini cambiano a seconda della buona o mala fede. Esempi: chi attraversa da anni il terreno altrui per arrivare alla strada può usucapire la servitù di passaggio; chi usa da anni una striscia del terreno del vicino può chiedere al giudice di accertare l'usucapione. È un acquisto a titolo originario. [P1.01 pp. 31–32]
+
+## Cap. 9 — Il rapporto obbligatorio
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Diritti di credito | Diritti di una persona verso un'altra persona, a ricevere una prestazione (detti anche di obbligazione o personali); sono relativi. | par. 9.1 |
+| Diritto personale di godimento | Il diritto di godere di un bene che nasce da un rapporto di credito, come la locazione; diverso dall'usufrutto e dall'abitazione. | par. 9.2 |
+| Rapporto obbligatorio | Il rapporto tra almeno un creditore e un debitore, collegati da una prestazione. | par. 9.3 |
+| Prestazione (art. 1174 c.c.) | Il contenuto del rapporto: deve essere suscettibile di valutazione economica; l'interesse del creditore può essere non patrimoniale. | par. 9.4 |
+| Fonti delle obbligazioni (art. 1173 c.c.) | Contratto, fatto illecito, ogni altro atto o fatto idoneo secondo l'ordinamento. | par. 9.5 |
+| Obbligazione parziaria (art. 1314 c.c.) | Ciascun creditore può chiedere solo la sua parte, ciascun debitore deve solo la sua. | par. 9.6 |
+| Obbligazione solidale (art. 1292 c.c.) | Più debitori obbligati per la stessa prestazione: ciascuno può essere costretto a pagare tutto; l'adempimento di uno libera tutti. | par. 9.6 |
+| *Favor creditoris* | Il principio per cui, con più debitori, la regola è la solidarietà: tutela il creditore. | par. 9.6 |
+| Azione di regresso | Il diritto del debitore che ha pagato l'intero di farsi restituire dagli altri la loro parte. | par. 9.6 |
+| Beneficio d'inventario | Accettazione dell'eredità dopo l'inventario: il patrimonio ereditato resta distinto da quello dell'erede. | par. 9.7 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Diritti | reali · di credito | su una cosa o verso una persona | par. 9.1 |
+| Diritti di credito (classificazione didattica, non della legge) | dare o consegnare · fare · non fare | che cosa si può pretendere | par. 9.2 |
+| Diritti di godimento | personali (locazione) · reali (usufrutto, abitazione) | diritto di credito o diritto reale | par. 9.2 |
+| Elementi del rapporto | creditore · debitore · prestazione | | par. 9.3 |
+| Requisiti | soggetti determinati o determinabili · prestazione patrimoniale | | par. 9.4 |
+| Fonti (art. 1173) | contratto · fatto illecito · altri atti o fatti idonei | | par. 9.5 |
+| Obbligazioni con più soggetti | parziarie · solidali (attive e passive) | si chiede la quota o l'intero | par. 9.6 |
+| Eredità | accettazione pura e semplice · con beneficio d'inventario · rinuncia | come si risponde dei debiti del defunto | par. 9.7 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 752 c.c. | i coeredi contribuiscono ai debiti ereditari in proporzione alle quote, salvo diversa disposizione del testatore | par. 9.6 |
+| Art. 1173 c.c. | le fonti delle obbligazioni | par. 9.5 |
+| Art. 1174 c.c. | prestazione valutabile economicamente, interesse anche non patrimoniale del creditore | par. 9.4 |
+| Art. 1292 c.c. | la nozione di obbligazione solidale; l'adempimento di uno libera tutti | par. 9.6 |
+| Art. 1314 c.c. | le obbligazioni divisibili non solidali: ciascuno per la sua parte | par. 9.6 |
+
+Solo nelle Note del tutor: artt. 490, 524, 754, 1294, 1299 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| La prestazione lavorativa; il non fare concorrenza | diritti di fare e di non fare | par. 9.2 |
+| La locazione e l'usufrutto o l'abitazione | diritto personale di godimento e diritto reale | par. 9.2 |
+| La vendita del televisore; il rapporto di lavoro | le posizioni di creditore e debitore sono reciproche | par. 9.3 |
+| Il biglietto del cinema da 14 € | prestazione economica, interesse non economico | par. 9.4 |
+| Tizio e Caio prestano 5.000 € ciascuno a Sempronio | obbligazione parziaria | par. 9.6 |
+| Tizio presta 10.000 € a Caio e Sempronio | solidarietà passiva | par. 9.6 |
+| Il debitore nullatenente | perché la regola è la solidarietà | par. 9.6 |
+| Caio paga 10.000 € e chiede 5.000 € a Sempronio | azione di regresso | par. 9.6 |
+| I tre eredi al 50%, 25% e 25% | debiti ereditari pro quota (art. 752) | par. 9.6 |
+| Il figlio chiamato dopo chi rinuncia; i creditori del rinunciante | rinuncia all'eredità | par. 9.7 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Diritti assoluti e relativi | Cap. 2 | presupposto |
+| Diritto reale e diritto di credito; l'affitto | Cap. 7, par. 7.6 | presupposto |
+| Beni fungibili, il denaro | Cap. 6, par. 6.6 | collegamento: le obbligazioni di pagare |
+| Adempimento, inadempimento, mora | Capp. 10–12 | conseguenza |
+| Il contratto come fonte | Capp. 13–19 | conseguenza |
+| Il fatto illecito come fonte | Cap. 20 | conseguenza |
+
+### Schema riepilogativo
+
+```schema
+🤝 CAP. 9 — IL RAPPORTO OBBLIGATORIO
+  1. Che cos'è
+    9.1 Diritto verso una persona; relativo
+    9.2 Dare, fare, non fare; diritti personali di godimento
+    9.3 Creditore, debitore, prestazione; posizioni reciproche
+    9.4 Soggetti determinabili; prestazione economica (art. 1174)
+  2. Da dove nasce
+    9.5 Contratto, fatto illecito, altri atti o fatti (art. 1173)
+  3. Più soggetti
+    9.6 Parziarie (art. 1314) e solidali (art. 1292); regresso
+    9.6 Regola: solidarietà; eccezione: debiti ereditari (art. 752)
+    9.7 Eredità: accettazione, rinuncia, beneficio d'inventario
+```
+
+### Da memorizzare
+
+1. ==I diritti di credito sono relativi: valgono verso persone determinate.==
+2. Dare, fare, non fare: classificazione didattica, non della legge.
+3. La locazione è un diritto personale di godimento, non un diritto reale.
+4. ==La prestazione deve essere valutabile economicamente; l'interesse del creditore può non esserlo (art. 1174).==
+5. Fonti: contratto, fatto illecito, ogni altro atto o fatto idoneo (art. 1173).
+6. ==Con più debitori la regola è la solidarietà (favor creditoris); l'adempimento di uno libera tutti; chi paga ha il regresso.==
+7. Debiti ereditari: pro quota (art. 752). Beneficio d'inventario: patrimoni distinti.
+
+**Trappole:** è l'interesse del creditore, non la prestazione, che può essere non patrimoniale · la solidarietà è la regola con più debitori, ma la legge o il contratto possono escluderla · il regresso non riguarda il creditore, che è già stato pagato.
+
+### Domande d'esame
+
+#### Domanda 1 — Che differenza c'è tra diritti reali e diritti di credito?
+
+**Risposta:** I diritti reali sono diritti su una cosa, come la proprietà, l'uso e l'abitazione. I diritti di credito, detti anche di obbligazione o personali, sono diritti di una persona verso un'altra persona, a ricevere una prestazione. Sono diritti relativi, perché riguardano soggetti determinati, e la loro tutela opera verso chi ha violato il diritto, non verso chiunque come per i diritti assoluti. Si possono distinguere, a fini didattici, in diritti di dare o consegnare, di fare e di non fare. La locazione dà un diritto personale di godimento, che è un diritto di credito, diverso dall'usufrutto o dall'abitazione, che sono diritti reali. [P1.01 pp. 32–33]
+
+#### Domanda 2 — Qual è la struttura del rapporto obbligatorio e quali requisiti deve avere?
+
+**Risposta:** Nel rapporto obbligatorio ci sono almeno un creditore, che ha diritto a ricevere, un debitore, che deve eseguire, e una prestazione, che ne è il contenuto. Spesso le posizioni sono reciproche: nella vendita di un televisore il venditore è creditore del prezzo e debitore della consegna, l'acquirente il contrario; nel lavoro il datore è creditore della prestazione e debitore dello stipendio. Requisiti: creditore e debitore devono essere determinati o determinabili al momento della nascita; la prestazione deve essere suscettibile di valutazione economica, mentre l'interesse del creditore può essere anche non patrimoniale (art. 1174), come chi paga 14 € il cinema per divertirsi. [P1.01 pp. 33–34]
+
+#### Domanda 3 — Quali sono le fonti delle obbligazioni?
+
+**Risposta:** Secondo l'art. 1173 c.c. le obbligazioni nascono dal contratto, dal fatto illecito e da ogni altro atto o fatto idoneo a produrle in conformità dell'ordinamento giuridico. Con il contratto una parte diventa debitore di una prestazione e l'altra creditore: per questo lo studio del contratto è legato a quello delle obbligazioni. [P1.01 pp. 38, 62]
+
+#### Domanda 4 — Che differenza c'è tra obbligazioni parziarie e solidali?
+
+**Risposta:** Quando da una parte ci sono più soggetti, l'obbligazione può essere parziaria o solidale. Nella parziaria (art. 1314) ciascun creditore può chiedere solo la sua parte e ciascun debitore deve solo la sua: se Tizio e Caio prestano 5.000 € ciascuno a Sempronio, ognuno chiede solo i suoi 5.000. Nella solidale (art. 1292) più debitori sono obbligati per la stessa prestazione e ciascuno può essere costretto a pagare tutto: se Tizio presta 10.000 € a Caio e Sempronio, può chiedere l'intero a uno solo; e l'adempimento di uno libera tutti. C'è anche la solidarietà attiva: ciascun creditore può chiedere l'intero e il pagamento a uno libera il debitore verso tutti. [P1.01 pp. 34–36]
+
+#### Domanda 5 — Perché con più debitori la regola è la solidarietà, e che cos'è il regresso?
+
+**Risposta:** Con più debitori e un creditore l'obbligazione è di regola solidale, salvo che la legge o il contratto dispongano diversamente, per il favor creditoris. Il motivo è pratico: se un debitore è nullatenente, una sentenza da sola non garantisce di recuperare il denaro; con la solidarietà il creditore sceglie il debitore con un patrimonio e ottiene tutto con un'unica azione. Chi ha pagato l'intero esercita poi l'azione di regresso: se Caio paga 10.000 € per sé e per Sempronio, gli chiede i 5.000 € pagati per lui. Se un condebitore è insolvente, la perdita si divide tra gli altri, compreso chi ha pagato. Un'eccezione di legge sono i debiti ereditari: per l'art. 752 i coeredi contribuiscono in proporzione alle quote, per esempio 50%, 25% e 25%. [P1.01 pp. 35–36]
+
+#### Domanda 6 — Che cosa può fare chi è chiamato a un'eredità con dei debiti?
+
+**Risposta:** Chi accetta subentra nei rapporti attivi e passivi del defunto, il de cuius: riceve anche i debiti, e con l'accettazione pura e semplice ne risponde anche con il proprio patrimonio. Può invece rinunciare: accettare non è obbligatorio, e la successione prosegue con i chiamati successivi, come il figlio; ma se rinuncia per sottrarre i beni ai suoi creditori, questi possono accettare al suo posto nei limiti previsti. Oppure può accettare con il beneficio d'inventario: prima si fa l'inventario di beni e debiti, e il patrimonio ereditato resta distinto da quello personale dell'erede. [P1.01 p. 37]
+
+## Cap. 10 — L'adempimento
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Adempimento | L'esatta esecuzione della prestazione dovuta: estingue l'obbligazione e libera il debitore. | par. 10.1 |
+| Correttezza (art. 1175 c.c.) | La regola di comportamento che vale per debitore e creditore in tutto il rapporto. | par. 10.2 |
+| Diligenza del buon padre di famiglia (art. 1176, c. 1) | Il comportamento che ci si aspetta da una persona media nella stessa situazione; criterio oggettivo. | par. 10.3 |
+| Diligenza professionale (art. 1176, c. 2) | Si valuta in base alla natura dell'attività: il professionista medio di quel settore. | par. 10.3 |
+| Perizia | La competenza tecnica necessaria per eseguire correttamente una prestazione. | par. 10.3 |
+| Obbligazione di risultato | Il debitore promette un risultato determinato (l'appalto della casa di due piani). | par. 10.4 |
+| Obbligazione di mezzi | Il debitore promette di svolgere l'attività con diligenza, senza garantire il risultato (l'avvocato). | par. 10.4 |
+| Prestazione fungibile e infungibile | Fungibile: può eseguirla chiunque; infungibile: conta chi la esegue (il violinista famoso). | par. 10.7 |
+| Accollo | L'assunzione del debito altrui. | par. 10.7 |
+| Creditore apparente (art. 1189 c.c.) | Chi sembra legittimato a ricevere per circostanze univoche: il debitore in buona fede che lo paga è liberato. | par. 10.9 |
+| Prestazione in luogo dell'adempimento (art. 1197 c.c.) | Una prestazione diversa da quella dovuta: libera il debitore solo se il creditore consente e quando è eseguita. | par. 10.10 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Regole di comportamento | correttezza (entrambe le parti) · diligenza (il debitore) | chi deve rispettarle | par. 10.2 e 10.3 |
+| Livelli di diligenza | ordinaria · professionale | persona media o professionista medio | par. 10.3 |
+| Obbligazioni di fare | di risultato · di mezzi | si garantisce il risultato o solo l'attività | par. 10.4 |
+| Aspetti dell'esattezza | quantità · qualità · tempo · luogo · modalità | | par. 10.6 |
+| Prestazioni | fungibili · infungibili | conta o no chi la esegue | par. 10.7 |
+| Pagamento alla persona sbagliata | creditore incapace · creditore apparente | il debitore è liberato? | par. 10.8 e 10.9 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1175 c.c. | debitore e creditore si comportano secondo correttezza | par. 10.2 |
+| Art. 1176 c.c. | diligenza del buon padre di famiglia; diligenza professionale secondo la natura dell'attività | par. 10.3 |
+| Art. 1183 c.c. | senza termine, la prestazione si può esigere subito; se serve un termine, lo fissa il giudice | par. 10.6 |
+| Art. 1189 c.c. | il pagamento in buona fede al creditore apparente libera il debitore | par. 10.9 |
+| Art. 1197 c.c. | la prestazione diversa libera solo con il consenso del creditore, quando è eseguita | par. 10.10 |
+
+Solo nelle Note del tutor o nei *Da verificare*: artt. 1180, 1181, 1182, 1184, 1190, 1269, 1273, 2236, 2559 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| I 5.000 € restituiti il 29 ottobre con l'1% | l'adempimento esatto estingue l'obbligazione | par. 10.1 |
+| Il corriere senza carburante | la mancanza di diligenza ordinaria | par. 10.3 |
+| L'avvocato, il medico, il chirurgo | la diligenza professionale e la perizia | par. 10.3 |
+| La casa di due piani; l'avvocato e la causa persa, l'atto non depositato | obbligazioni di risultato e di mezzi | par. 10.4 |
+| Il vestito da consegnare; l'incidente causato da un altro | diligenza nelle consegne; caso fortuito o forza maggiore | par. 10.4 |
+| L'intervento difficile; il braccio sbagliato | la difficoltà tecnica e la colpa; la politica del diritto | par. 10.5 |
+| 99 penne, penne rosse, 999,50 € | l'integralità della prestazione | par. 10.6 |
+| La consegna entro l'8 ottobre 2026; il denaro al domicilio del creditore | tempo e luogo | par. 10.6 |
+| I 10.000 € pagati da un altro; il violinista famoso | prestazioni fungibili e infungibili | par. 10.7 |
+| Tizio, Caio e Sempronio con due debiti da 10.000 € | accollo e surrogazione (punto 10) | par. 10.7 |
+| Il pagamento al minore | il creditore incapace | par. 10.8 |
+| Il cliente che paga il vecchio titolare dell'azienda | il creditore apparente | par. 10.9 |
+| Le pere invece delle mele; 600 € a saldo di 1.000 | la prestazione in luogo dell'adempimento | par. 10.10 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Il rapporto obbligatorio | Cap. 9 | presupposto |
+| Minore, interdetto, inabilitato | Cap. 5, par. 5.5 | presupposto del creditore incapace |
+| Beni fungibili e infungibili | Cap. 6, par. 6.6 | collegamento |
+| Inadempimento, caso fortuito, forza maggiore | Cap. 11 | conseguenza |
+| Mora del creditore, correttezza | Cap. 12 | conseguenza |
+
+### Schema riepilogativo
+
+```schema
+✅ CAP. 10 — L'ADEMPIMENTO
+  1. Che cos'è
+    10.1 Esatta esecuzione: estingue e libera
+  2. Come si comporta il debitore
+    10.2 Correttezza (art. 1175), anche il creditore
+    10.3 Diligenza ordinaria e professionale (art. 1176); perizia
+    10.4 Obbligazioni di mezzi e di risultato
+    10.5 Difficoltà tecnica e colpa
+  3. Che cosa, chi, a chi
+    10.6 Esattezza: per intero, nel tempo (art. 1183), nel luogo
+    10.7 Prestazioni fungibili e infungibili; accollo, surrogazione
+    10.8 Creditore incapace: si paga al rappresentante
+    10.9 Creditore apparente (art. 1189)
+    10.10 Prestazione diversa solo con il consenso (art. 1197)
+```
+
+### Da memorizzare
+
+1. ==Adempimento = esatta esecuzione della prestazione dovuta: l'obbligazione si estingue.==
+2. La correttezza (art. 1175) vale anche per il creditore, che deve collaborare.
+3. ==Diligenza ordinaria = persona media; professionale = professionista medio del settore (art. 1176).==
+4. Risultato: conta il risultato (la casa). Mezzi: conta l'attività diligente (l'avvocato).
+5. Anche 50 centesimi in meno non bastano. Senza termine, si può esigere subito (art. 1183); il termine si presume a favore del debitore.
+6. Al creditore incapace si paga tramite il rappresentante; al creditore apparente in buona fede il pagamento libera (art. 1189).
+7. ==La prestazione diversa libera solo con il consenso del creditore, anche se vale di più (art. 1197).==
+
+**Trappole:** l'avvocato che perde la causa non è per forza inadempiente · diligenza ≠ perizia · diligenza ≠ accertamento dell'inadempimento · le pere valgono di più, ma senza consenso non liberano.
+
+### Domande d'esame
+
+#### Domanda 1 — Che cos'è l'adempimento e quali principi lo regolano?
+
+**Risposta:** L'adempimento è l'esatta esecuzione della prestazione dovuta: il debitore fa ciò che ha promesso, rispettando modalità, tempi e luoghi; l'obbligazione si estingue e il debitore è liberato, come chi restituisce i 5.000 € prestati il 29 ottobre, prima della scadenza del 30, con l'1% di interessi e nel luogo concordato. Due principi lo regolano. La correttezza (art. 1175) vale per entrambe le parti: anche il creditore non deve ostacolare l'adempimento e deve collaborare a ricevere la prestazione, il che conta nella mora del creditore. La diligenza (art. 1176) è il criterio con cui si valuta il comportamento del debitore. [P1.01 pp. 37–39]
+
+#### Domanda 2 — Che cos'è la diligenza e che differenza c'è tra diligenza ordinaria e professionale?
+
+**Risposta:** Per l'art. 1176 il debitore deve usare la diligenza del buon padre di famiglia: il comportamento ragionevolmente atteso da una persona media nella stessa situazione. È un criterio oggettivo: non conta se il debitore ha fatto del suo meglio, ma se ha fatto ciò che si può pretendere; il corriere che resta senza carburante è negligente. Per le attività professionali il comma 2 chiede di valutare la diligenza secondo la natura dell'attività: il parametro è il professionista medio del settore, come l'avvocato o il chirurgo. Conta anche la perizia, cioè la competenza tecnica: la diligenza riguarda il modo, la perizia la competenza. [P1.01 pp. 39–40]
+
+#### Domanda 3 — Che differenza c'è tra obbligazioni di mezzi e di risultato?
+
+**Risposta:** Riguardano le obbligazioni di fare. In quella di risultato il debitore promette un risultato determinato: nell'appalto per una casa di due piani, se il costruttore ne fa uno solo è inadempiente, anche se ha lavorato con impegno; per sapere se ne risponde contano poi le regole sulla responsabilità. In quella di mezzi il debitore promette di svolgere l'attività con i mezzi e le capacità richiesti: l'avvocato non garantisce la vittoria, e se il cliente perde non è automaticamente inadempiente; lo è se, per esempio, non deposita in tempo un atto fondamentale. Qui la diligenza ha un ruolo centrale. [P1.01 pp. 40–41]
+
+#### Domanda 4 — Che cosa vuol dire che l'adempimento deve essere esatto?
+
+**Risposta:** La prestazione va eseguita come prevista, per quantità, qualità, tempo, luogo e modalità. Chi deve 100 penne blu non può darne 99, né darne di rosse senza consenso; chi deve 1.000 € e ne paga 999,50 deve ancora 50 centesimi. Per il tempo, l'art. 1183: senza termine il creditore può esigere subito; se un termine è necessario e le parti non l'hanno fissato, lo stabilisce il giudice; se c'è una scadenza va rispettata, e il termine si presume a favore del debitore. Per il luogo decidono le parti; altrimenti il denaro si paga al domicilio del creditore. [P1.01 pp. 41–42]
+
+#### Domanda 5 — Chi deve adempiere, e a chi si deve pagare?
+
+**Risposta:** Di regola adempie il debitore; ma se la prestazione è fungibile, come restituire 10.000 €, può pagare anche un altro; se è infungibile, come il concerto del violinista famoso, no. Il professore richiama anche l'accollo, cioè l'assunzione del debito altrui, e la surrogazione. Quanto a chi riceve: al creditore incapace, come un minore, non basta consegnare il denaro, bisogna pagare al rappresentante, altrimenti si rischia di pagare due volte. Il debitore che paga in buona fede il creditore apparente, cioè chi sembra legittimato in base a circostanze univoche, è invece liberato (art. 1189): per esempio il cliente che paga il vecchio titolare di un'azienda venduta senza sapere della cessione. [P1.01 pp. 42–44]
+
+#### Domanda 6 — Che cos'è la prestazione in luogo dell'adempimento?
+
+**Risposta:** È la *datio in solutum* dell'art. 1197: il debitore non può liberarsi con una prestazione diversa da quella dovuta, anche se di valore uguale o maggiore, salvo che il creditore consenta; l'obbligazione si estingue quando la prestazione diversa è eseguita. Se Tizio deve a Caio un quintale di mele da 1.000 €, non può imporgli un quintale e mezzo di pere da 1.500 €; se Caio accetta e le riceve, il debito è estinto. Il creditore può anche accettare meno, per esempio 600 € a saldo di 1.000, rinunciando al resto, secondo la portata dell'accordo. [P1.01 p. 44]
+
+## Cap. 11 — L'inadempimento e la responsabilità del debitore
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Inadempimento | Il debitore non esegue la prestazione dovuta o la esegue in modo inesatto; è un fatto oggettivo. | par. 11.1 e 11.2 |
+| Responsabilità per inadempimento (art. 1218 c.c.) | Il debitore inadempiente risarcisce il danno, se non prova l'impossibilità della prestazione per causa a lui non imputabile. | par. 11.3 |
+| Impossibilità sopravvenuta | Un evento, arrivato dopo la nascita dell'obbligazione, che impedisce la prestazione; deve dipendere da causa non imputabile. | par. 11.4 |
+| Forza maggiore | Un evento esterno che non si può evitare con la diligenza (guerra, rivolte, scioperi improvvisi, blocco dell'autostrada). | par. 11.4 |
+| Caso fortuito | Un evento che nelle circostanze concrete non si può prevedere ed evitare (la nave che affonda). | par. 11.4 |
+| Inadempimento doloso | Il debitore sceglie volontariamente di non adempiere. | par. 11.6 |
+| Inadempimento colposo | Deriva da negligenza, imprudenza o imperizia, senza volerlo; la colpa può essere grave o lieve. | par. 11.6 |
+| Responsabilità oggettiva e indiretta | Si risponde senza dover provare una colpa personale (animali, attività pericolose, fatto altrui): sono eccezioni. | par. 11.7 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Forme dell'inadempimento | mancata esecuzione · esecuzione inesatta (quantità, qualità, tempo, luogo, modalità) | | par. 11.1 |
+| Gravità | totale · parziale · per ritardo | quanto e quando si esegue | par. 11.1 |
+| Cause non imputabili | forza maggiore · caso fortuito | evento esterno inevitabile o evento imprevedibile | par. 11.4 |
+| Impossibilità per tipo | denaro e beni generici · bene specifico · fare · risultato · non fare | la natura della prestazione | par. 11.5 |
+| Elemento soggettivo | dolo · colpa grave · colpa lieve | volontà o grado della negligenza | par. 11.6 |
+| Tipi di responsabilità | per colpa · oggettiva o indiretta | serve o no la colpa personale | par. 11.7 |
+| Passaggi verso il risarcimento | inadempimento → responsabilità → risarcimento | l'ordine del ragionamento | par. 11.9 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1218 c.c. | il debitore inadempiente risarcisce, se non prova l'impossibilità per causa a lui non imputabile | par. 11.3 |
+
+Solo nelle Note del tutor: artt. 1228, 1256 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| Il telefono non consegnato; le 99 penne; la consegna in ritardo | le forme dell'inadempimento | par. 11.1 e 11.2 |
+| Lo sciopero dei treni improvviso o annunciato | l'evento evitabile o no | par. 11.4 |
+| Il blocco dell'autostrada; il corriere senza carburante | forza maggiore o negligenza | par. 11.4 |
+| La nave dall'America; l'appartamento distrutto | il caso fortuito | par. 11.4 |
+| I 1.000 € rubati | il denaro non si estingue per impossibilità | par. 11.5 |
+| Il quadro di Picasso; l'incendio o la sigaretta | il bene specifico e la causa dell'evento | par. 11.5 |
+| Il violinista con il braccio rotto | l'impossibilità nelle obbligazioni di fare | par. 11.5 |
+| La frana sul cantiere | bisogna verificare la causa concreta | par. 11.5 |
+| Il non fare concorrenza | l'impossibilità nelle obbligazioni di non fare | par. 11.5 |
+| Tizio che non paga; il credito inventato | l'inadempimento doloso | par. 11.6 |
+| Lo sciopero dei distributori annunciato | l'inadempimento colposo | par. 11.6 |
+| Le società sportive e i tifosi; il cane; i minori; la centrale nucleare | la responsabilità senza colpa | par. 11.7 |
+| Guidare scrivendo un messaggio | non serve volere il danno | par. 11.8 |
+| Il vestito non consegnato | i tre passaggi | par. 11.9 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Esattezza dell'adempimento, diligenza | Cap. 10 | presupposto |
+| Attività tecnicamente difficili | Cap. 10, par. 10.5 | collegamento |
+| Mora e risarcimento | Cap. 12 | conseguenza |
+| Dolo come vizio del consenso | Cap. 18 | da non confondere |
+| Responsabilità oggettiva e indiretta | Cap. 20, par. 20.5 | collegamento |
+| La risoluzione per inadempimento | Cap. 19 | conseguenza |
+
+### Schema riepilogativo
+
+```schema
+⚠️ CAP. 11 — L'INADEMPIMENTO
+  1. Che cos'è
+    11.1 Mancata o inesatta esecuzione; totale, parziale, ritardo
+    11.2 Fatto oggettivo ≠ responsabilità
+  2. Quando il debitore risponde
+    11.3 Art. 1218: risarcisce, salvo prova della causa non imputabile
+    11.4 Forza maggiore e caso fortuito; gli ausiliari
+    11.5 Denaro, bene specifico, fare, risultato, non fare
+  3. Il comportamento del debitore
+    11.6 Dolo, colpa grave, colpa lieve
+    11.7 Eccezioni: responsabilità oggettiva e indiretta
+    11.8 Volere la condotta, non il danno
+    11.9 Inadempimento → responsabilità → risarcimento
+```
+
+### Da memorizzare
+
+1. ==L'inadempimento è un fatto oggettivo; la responsabilità dipende dalla causa.==
+2. Anche il ritardo è inadempimento.
+3. ==Art. 1218: il debitore risarcisce, se non prova l'impossibilità per causa non imputabile.==
+4. Difficile o scomodo non basta: serve l'impossibilità, non imputabile.
+5. Il denaro rubato non libera il debitore; il bene specifico distrutto senza colpa sì.
+6. Dolo = volontà di non adempiere; colpa = negligenza, imprudenza, imperizia (grave o lieve).
+7. ==I tre passaggi: inadempimento → responsabilità → risarcimento.==
+
+**Trappole:** la prova liberatoria spetta al debitore · non ogni incendio è caso fortuito · dolo nell'inadempimento ≠ dolo vizio del consenso · la responsabilità senza colpa è un'eccezione · responsabilità oggettiva e indiretta non coincidono del tutto.
+
+### Domande d'esame
+
+#### Domanda 1 — Che differenza c'è tra inadempimento e responsabilità del debitore?
+
+**Risposta:** L'inadempimento si ha quando il debitore non esegue la prestazione o la esegue in modo inesatto per quantità, qualità, tempo, luogo o modalità; può essere totale, parziale o per ritardo. È un fatto oggettivo: si accerta confrontando la prestazione dovuta con quella eseguita, come il telefono non consegnato o le 99 penne invece di 100. La responsabilità è un'altra questione: bisogna capire perché il debitore non ha adempiuto, se per negligenza, imprudenza o volontà, oppure per un evento sopravvenuto non imputabile. L'inadempimento non comporta automaticamente la responsabilità. [P1.01 pp. 44–45, 51]
+
+#### Domanda 2 — Che cosa stabilisce l'art. 1218 c.c.?
+
+**Risposta:** L'art. 1218 stabilisce che il debitore che non esegue esattamente la prestazione dovuta è tenuto al risarcimento del danno, se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione derivante da causa a lui non imputabile. Il ragionamento ha quattro passaggi: il debitore doveva una prestazione; non l'ha eseguita o l'ha eseguita male; deve risarcire, salvo le condizioni di legge; per liberarsi deve provare l'impossibilità per causa non imputabile. È la norma centrale della responsabilità contrattuale. [P1.01 pp. 45–46]
+
+#### Domanda 3 — Che cos'è l'impossibilità sopravvenuta e quali sono i suoi esempi?
+
+**Risposta:** È un evento che, dopo la nascita dell'obbligazione, impedisce di eseguire la prestazione; non basta che l'adempimento sia diventato difficile o scomodo, e la causa non deve essere imputabile al debitore. La forza maggiore è un evento esterno che non si evita con la diligenza: guerra, rivolte civili, alcuni scioperi, il blocco improvviso dell'autostrada. Il caso fortuito è un evento che non si può ragionevolmente prevedere ed evitare: la nave che affonda con un pacco dall'America. Conta sempre il caso concreto: lo sciopero annunciato giorni prima non giustifica, e la valutazione riguarda anche gli ausiliari del debitore. [P1.01 p. 46]
+
+#### Domanda 4 — Come si valuta l'impossibilità nei diversi tipi di obbligazione?
+
+**Risposta:** Dipende dalla prestazione. Per il denaro e i beni generici il debitore non può invocare l'impossibilità: se a Tizio rubano i 1.000 € da restituire a Caio, deve procurarseli. Per un bene specifico, come un quadro di Picasso, la distruzione può rendere impossibile la prestazione, se la causa non è imputabile: un incendio casuale sì, uno causato da una sigaretta lasciata accesa no. Nelle obbligazioni di fare si guarda l'attività promessa: il violinista investito che si rompe un braccio. In quelle di risultato si verifica la causa concreta: per la frana sul cantiere bisogna vedere se il costruttore aveva fatto gli studi tecnici. In quelle di non fare, come il non fare concorrenza, di norma non si può invocare un evento esterno. [P1.01 pp. 47–48]
+
+#### Domanda 5 — Che differenza c'è tra inadempimento doloso e colposo?
+
+**Risposta:** È doloso quando il debitore sceglie volontariamente di non adempiere: Tizio che decide di non pagare i 1.000 € a Caio, o chi si inventa un credito per non pagare. È colposo quando deriva da negligenza, imprudenza o imperizia, senza volerlo: il corriere che resta senza carburante, magari nonostante uno sciopero dei distributori annunciato. La colpa può essere grave o lieve, e il grado conta soprattutto nelle attività tecniche complesse. Nel dolo si vuole il comportamento; nella colpa le conseguenze non sono volute, ma derivano da un comportamento imprudente, come guidare scrivendo un messaggio. Il dolo nell'inadempimento non va confuso con il dolo come vizio del consenso, che è l'inganno per far concludere un contratto. [P1.01 pp. 48–50]
+
+#### Domanda 6 — Esistono casi di responsabilità senza colpa?
+
+**Risposta:** Sì, come eccezioni al modello generale basato su dolo e colpa. La lezione le chiama responsabilità oggettiva, precisando che alcune sono tecnicamente responsabilità indiretta, e che le due categorie non coincidono del tutto. Esempi: le società sportive per i danni dei tifosi; il proprietario del cane che scappa e morde, anche se aveva preso precauzioni; alcune forme di responsabilità per i minori; chi gestisce attività pericolose, come una centrale nucleare. Non eliminano l'importanza generale dell'elemento soggettivo. [P1.01 pp. 49–50]
+
+#### Domanda 7 — Quali passaggi bisogna seguire prima di arrivare al risarcimento?
+
+**Risposta:** Tre passaggi distinti: accertare l'inadempimento, cioè se la prestazione è stata omessa o eseguita male; accertare la responsabilità, cioè se l'inadempimento è imputabile al debitore o dipende da una causa non imputabile; valutare il risarcimento, cioè le conseguenze dannose. Per il vestito non consegnato in tempo: si confrontano le date; poi si vede perché non è arrivato, se per il rifornimento dimenticato o per un evento imprevedibile; solo dopo si valuta il danno. Anche per i professionisti il risultato mancato non basta a dimostrare la responsabilità. [P1.01 p. 50]
+
+## Cap. 12 — Mora e risarcimento del danno contrattuale
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Costituzione in mora (art. 1219 c.c.) | L'intimazione o richiesta scritta con cui il creditore chiede al debitore in ritardo di adempiere. | par. 12.1 |
+| Effetto della mora del debitore (art. 1221 c.c.) | Il debitore in mora non è liberato dall'impossibilità sopravvenuta non imputabile, salvo provare che la cosa sarebbe perita anche presso il creditore. | par. 12.2 |
+| Risarcimento del danno | Una somma di denaro che compensa, nei limiti di legge, le conseguenze negative dell'inadempimento e ristabilisce l'equilibrio tra le parti. | par. 12.4 |
+| Danno emergente (art. 1223 c.c.) | La perdita subita dal creditore. | par. 12.5 |
+| Lucro cessante (art. 1223 c.c.) | Il guadagno che il creditore non ha potuto ottenere per l'inadempimento. | par. 12.5 |
+| Conseguenza immediata e diretta | Il legame richiesto tra inadempimento e danno: le conseguenze lontane o indirette non si risarciscono. | par. 12.6 |
+| Prevedibilità (art. 1225 c.c.) | Nei contratti, se non c'è dolo, si risarcisce solo il danno prevedibile quando è nata l'obbligazione. | par. 12.7 |
+| Concorso di colpa del creditore | Se il creditore ha contribuito all'inadempimento, il risarcimento si riduce. | par. 12.8 |
+| Mora del creditore (artt. 1206 ss.) | Il creditore che senza motivo legittimo non riceve la prestazione o non collabora. | par. 12.9 |
+| Offerta reale | L'offerta effettiva della prestazione con le modalità di legge, per costituire in mora il creditore. | par. 12.9 |
+| Liquidazione equitativa (art. 1226 c.c.) | Se il danno non si può provare nel preciso ammontare, lo liquida il giudice con valutazione equitativa. | par. 12.11 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Mora senza intimazione | fatto illecito · rifiuto scritto · termine scaduto con prestazione al domicilio del creditore · obbligazioni di non fare | | par. 12.3 |
+| Voci del danno patrimoniale | danno emergente · lucro cessante | perdita o guadagno mancato | par. 12.5 |
+| Tipi di danno | patrimoniale · non patrimoniale (morale, biologico: solo nel fatto illecito) | | par. 12.5 |
+| Limiti del risarcimento | conseguenza immediata e diretta · prevedibilità (salvo dolo) | | par. 12.6 e 12.7 |
+| Mora | del debitore · del creditore | chi ritarda o ostacola | par. 12.1 e 12.9 |
+| Effetti della mora del creditore | rischio al creditore · niente interessi e frutti non percepiti · danni · spese di custodia | | par. 12.10 |
+| Liquidazione | ordinaria · equitativa | si può provare o no l'ammontare | par. 12.11 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1206 c.c. e seguenti | la mora del creditore | par. 12.9 |
+| Art. 1207 c.c. | gli effetti della mora del creditore | par. 12.10 |
+| Art. 1218 c.c. | la responsabilità contrattuale per inadempimento | par. 12.4 |
+| Art. 1219 c.c. | la costituzione in mora con intimazione scritta | par. 12.1 |
+| Art. 1221 c.c. | il debitore in mora non è liberato dall'impossibilità sopravvenuta, salvo che la cosa sarebbe perita comunque | par. 12.2 |
+| Art. 1223 c.c. | danno emergente e lucro cessante, se conseguenza immediata e diretta | par. 12.5 e 12.6 |
+| Art. 1225 c.c. | senza dolo, solo il danno prevedibile | par. 12.7 |
+| Art. 1226 c.c. | la liquidazione equitativa | par. 12.11 |
+
+Solo nelle Note del tutor: artt. 1222, 1227 c.c. (e l'elenco numerato dell'art. 1219, comma 2).
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| Il televisore bruciato in magazzino dopo la mora; il difetto di fabbricazione | il rischio aggravato e l'unica prova liberatoria | par. 12.2 |
+| Il violinista dell'Arena di Verona | non si può costringere a suonare: si risarcisce | par. 12.4 |
+| Il televisore per il salotto e quelli del commerciante | danno emergente e lucro cessante | par. 12.5 |
+| Il ciclista cuoco investito | le due voci anche nel fatto illecito | par. 12.5 |
+| Il pedone e l'ambulanza; il capoufficio | il nesso immediato e diretto | par. 12.6 |
+| Lo stock di televisori; il gioiello e il divorzio | prevedibile e imprevedibile | par. 12.7 |
+| Il commerciante che sposta il negozio | il concorso di colpa del creditore | par. 12.8 |
+| I televisori depositati in magazzino | l'offerta reale e la mora del creditore | par. 12.9 |
+| 10 televisori a 1.000 € rivenduti a 1.500 € | il calcolo semplice del danno | par. 12.11 |
+| Il prof. Danilo Galletti; il giudice unico e il collegio | le criticità della liquidazione equitativa | par. 12.11 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Art. 1218, causa non imputabile | Cap. 11 | presupposto |
+| Correttezza e collaborazione del creditore | Cap. 10, par. 10.2 | presupposto della mora del creditore |
+| Dolo nell'inadempimento | Cap. 11, par. 11.6 | presupposto dell'eccezione all'art. 1225 |
+| Fatto illecito, danno non patrimoniale | Cap. 20 | alternativa |
+| Risoluzione per inadempimento | Cap. 19 | conseguenza |
+
+### Schema riepilogativo
+
+```schema
+💶 CAP. 12 — MORA E RISARCIMENTO
+  1. La mora del debitore
+    12.1 Intimazione scritta (art. 1219)
+    12.2 Rischio aggravato (art. 1221)
+    12.3 Quattro casi senza intimazione
+  2. Il risarcimento
+    12.4 Somma che ristabilisce l'equilibrio
+    12.5 Danno emergente e lucro cessante (art. 1223)
+    12.6 Solo conseguenze immediate e dirette
+    12.7 Solo danni prevedibili, salvo dolo (art. 1225)
+    12.8 Concorso di colpa del creditore
+  3. La mora del creditore
+    12.9 Rifiuto o mancata collaborazione; offerta reale
+    12.10 Quattro effetti (art. 1207)
+  4. Il calcolo
+    12.11 Liquidazione equitativa (art. 1226) e le sue criticità
+```
+
+### Da memorizzare
+
+1. ==La costituzione in mora è un'intimazione scritta (art. 1219); aggrava il rischio del debitore (art. 1221).==
+2. Il debitore in mora si libera solo provando che la cosa sarebbe perita anche presso il creditore.
+3. Niente intimazione: fatto illecito, rifiuto scritto, termine scaduto al domicilio del creditore, non fare.
+4. ==Danno emergente = perdita; lucro cessante = guadagno mancato (art. 1223).==
+5. ==Si risarciscono solo le conseguenze immediate e dirette; nei contratti, senza dolo, solo i danni prevedibili (art. 1225).==
+6. La colpa del creditore riduce il risarcimento; la mora del creditore gli sposta il rischio (art. 1207).
+7. Se il danno non si può provare nell'importo, il giudice lo liquida con equità (art. 1226).
+
+**Trappole:** la prevedibilità non vale per il fatto illecito e cede davanti al dolo · un danno legato solo indirettamente all'inadempimento non si risarcisce · la liquidazione equitativa non è arbitraria e resta impugnabile · mora del debitore ≠ mora del creditore.
+
+### Domande d'esame
+
+#### Domanda 1 — Che cos'è la costituzione in mora e quali effetti produce?
+
+**Risposta:** Quando il debitore non adempie entro il termine, il creditore può costituirlo in mora con un'intimazione o richiesta scritta di adempiere (art. 1219). L'effetto principale è l'aggravamento del rischio: per l'art. 1221 il debitore in mora non è liberato dall'impossibilità sopravvenuta per causa non imputabile. Se il venditore in mora tiene il televisore in magazzino e un fulmine lo brucia, ne risponde lo stesso. Può liberarsi solo provando che la cosa sarebbe perita anche presso il creditore, per esempio per un grave difetto di fabbricazione: una prova molto difficile. L'intimazione non serve se il debito nasce da fatto illecito, se il debitore ha rifiutato per iscritto, se il termine è scaduto e la prestazione andava eseguita al domicilio del creditore, e nelle obbligazioni di non fare. [P1.01 pp. 51–53, 58]
+
+#### Domanda 2 — Che differenza c'è tra danno emergente e lucro cessante?
+
+**Risposta:** Sono le due voci del danno patrimoniale dell'art. 1223. Il danno emergente è la perdita subita, il lucro cessante il guadagno mancato. Non sempre ci sono entrambe: chi compra un televisore per il salotto e non lo riceve perde i 1.000 € pagati, ma non un guadagno; il commerciante che compra televisori all'ingrosso per rivenderli perde la somma pagata e il margine della rivendita. Valgono anche nel fatto illecito: il ciclista cuoco investito ha come danno emergente le spese mediche e come lucro cessante il guadagno del ristorante chiuso tre mesi. Nel fatto illecito ci sono anche danni non patrimoniali, morale e biologico. [P1.01 pp. 53–55]
+
+#### Domanda 3 — Quali limiti ha il risarcimento del danno contrattuale?
+
+**Risposta:** Due. Primo, il danno deve essere conseguenza immediata e diretta dell'inadempimento (art. 1223): chi investe un pedone risponde della spalla rotta, non della morte causata dall'incidente dell'ambulanza; chi non consegna un televisore non risponde del licenziamento deciso dal capoufficio invitato alla partita. Secondo, nei contratti, se l'inadempimento non è doloso, si risarcisce solo il danno prevedibile quando è nata l'obbligazione (art. 1225): il grossista poteva prevedere che il commerciante non avrebbe rivenduto i televisori; il gioielliere non poteva prevedere il divorzio del cliente. Se l'inadempimento è doloso si risponde anche dei danni imprevedibili; e la prevedibilità non si applica al fatto illecito. [P1.01 pp. 55–57]
+
+#### Domanda 4 — Che cosa succede se il creditore contribuisce all'inadempimento?
+
+**Risposta:** Il creditore non è sempre passivo: a volte deve collaborare. Se l'inadempimento è causato, anche solo in parte, dal suo comportamento colposo, il risarcimento si riduce secondo la gravità della colpa e il peso che ha avuto. Nell'esempio del commerciante che, trovati televisori a metà prezzo, sposta il negozio perché il grossista non lo trovi e poi chiede il risarcimento, il creditore ha impedito deliberatamente l'adempimento e non può pretendere un risarcimento pieno. [P1.01 pp. 58–59]
+
+#### Domanda 5 — Che cos'è la mora del creditore e quali effetti ha?
+
+**Risposta:** Per gli artt. 1206 e seguenti il creditore è in mora quando, senza motivo legittimo, non riceve la prestazione offerta nei modi di legge o non fa ciò che serve perché il debitore adempia: rifiuta, non si presenta, non collabora, crea ostacoli. Uno strumento per costituirlo in mora è l'offerta reale: il debitore che non trova il creditore deposita i televisori in un magazzino e glielo comunica. Gli effetti (art. 1207) sono quattro: l'impossibilità sopravvenuta non imputabile passa a carico del creditore; non sono più dovuti interessi e frutti non percepiti; il creditore risarcisce i danni della sua mora; paga le spese di custodia e conservazione. Il creditore non può trarre vantaggio dal proprio comportamento ostativo. [P1.01 pp. 59–61]
+
+#### Domanda 6 — Che cos'è la liquidazione equitativa del danno?
+
+**Risposta:** Per l'art. 1226, se il danno non può essere provato nel suo preciso ammontare, il giudice lo liquida con valutazione equitativa. A volte il calcolo è semplice, come i 5.000 € di guadagno mancato su dieci televisori comprati a 1.000 € e rivenduti a 1.500 €; ma spesso provare l'importo è complesso, e il giudice non può negare il risarcimento solo perché manca un calcolo preciso. L'equità non significa arbitrio: la decisione va motivata e resta impugnabile. Il professore ne sottolinea le criticità: la discrezionalità può lasciare spazio a simpatie o antipatie, soprattutto con un giudice unico anziché un collegio, come raccontava il prof. Danilo Galletti, ex magistrato; la descrive come una decisione quasi *ad nutum*. [P1.01 pp. 61–62]
+
+## Cap. 13 — Il contratto: nozione, autonomia contrattuale, classificazioni, atti unilaterali
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Contratto (art. 1321 c.c.) | L'accordo di due o più parti per costituire, regolare o estinguere tra loro un rapporto giuridico patrimoniale. | par. 13.2 |
+| Parte | Un centro di interessi nel contratto, anche formato da più persone (i quattro fratelli venditori). | par. 13.2 |
+| Autonomia contrattuale (art. 1322 c.c.) | La libertà di decidere se contrarre, con chi, con quale tipo e contenuto, entro i limiti di legge; anche contratti atipici meritevoli di tutela. | par. 13.3 |
+| Contratto tipico | Un contratto disciplinato espressamente dalla legge (compravendita, mutuo, lavoro, società, permuta). | par. 13.4 |
+| Contratto atipico | Un contratto non previsto da un tipo di legge, ammesso se realizza interessi meritevoli di tutela (leasing, factoring, catering, merchandising). | par. 13.4 |
+| Franchising | Contratto con cui un imprenditore autonomo entra nella rete di un marchio; nato atipico, poi regolato da una legge. | par. 13.4 |
+| Contratto di scambio (sinallagmatico) | Le parti si scambiano prestazioni opposte (la compravendita). | par. 13.6 |
+| Contratto con comunione di scopo | Le parti mettono insieme risorse per un fine comune (società, associazione). | par. 13.6 |
+| Atto unilaterale | Un atto in cui la dichiarazione di una sola parte basta a produrre effetti giuridici; numero chiuso. | par. 13.7 |
+| Promessa al pubblico | La promessa di una prestazione a chiunque si trovi in una situazione o compia un'azione (il gatto smarrito). | par. 13.7 |
+| Atto recettizio | Un atto che produce effetto quando arriva a conoscenza del destinatario (dimissioni, recesso, diffida). | par. 13.7 |
+| Negozio giuridico | La categoria generale delle manifestazioni di volontà dirette a produrre effetti giuridici. | par. 13.8 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Elementi della definizione (art. 1321) | accordo · due o più parti · costituire, regolare, estinguere · patrimonialità | | par. 13.2 |
+| Aspetti dell'autonomia | non contrarre · scegliere il tipo · determinare il contenuto · contratti atipici | | par. 13.3 |
+| Elementi del contenuto | necessari (l'oggetto) · facoltativi (clausola penale, termine, condizione) | | par. 13.3 |
+| Contratti | tipici · atipici | previsti o no dalla legge | par. 13.4 |
+| Parti | bilaterali · plurilaterali | numero delle parti | par. 13.6 |
+| Funzione | di scambio · con comunione di scopo | prestazioni opposte o fine comune | par. 13.6 |
+| Atti unilaterali | recettizi · non recettizi | serve o no la conoscenza del destinatario | par. 13.7 |
+| Negozi giuridici | contratti · atti unilaterali · altri (matrimonio) | | par. 13.8 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1321 c.c. | la definizione di contratto | par. 13.2 |
+| Art. 1322 c.c. | l'autonomia contrattuale: contenuto libero nei limiti di legge; contratti atipici meritevoli di tutela | par. 13.3 |
+| Art. 1323 c.c. | le norme generali valgono per tutti i contratti, anche atipici | par. 13.5 |
+| Art. 1324 c.c. | le norme sui contratti valgono, se compatibili, per gli atti unilaterali tra vivi patrimoniali | par. 13.7 |
+| Art. 1987 c.c. | la promessa unilaterale obbliga solo nei casi previsti dalla legge | par. 13.7 |
+
+Solo nelle Note del tutor o nei *Da verificare*: artt. 1334, 1988, 1989 c.c.; L. 129/2004 (franchising); L. 124/2017, art. 1, c. 136 (leasing, punto 31).
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| I quattro fratelli che vendono la casa ereditata | parte ≠ persona | par. 13.2 |
+| Il biglietto del cinema | prestazione patrimoniale, interesse anche non economico | par. 13.2 |
+| Il matrimonio, l'adozione | non sono contratti | par. 13.2 |
+| La violenza fisica e morale | la libertà di non contrarre | par. 13.3 |
+| Compravendita o permuta | la scelta del tipo | par. 13.3 |
+| La compravendita di cocaina | i limiti del contenuto | par. 13.3 |
+| Clausola penale, termine, condizione | elementi facoltativi | par. 13.3 |
+| Leasing, factoring, catering, merchandising | contratti atipici | par. 13.4 |
+| Il ristorante McDonald's | il franchising | par. 13.4 |
+| Il riscatto del bene | il leasing | par. 13.4 |
+| La compravendita; la società, l'associazione, il consorzio, le reti di imprese | bilaterali e plurilaterali | par. 13.6 |
+| L'associazione dei lettori con la quota di 10 € | la comunione di scopo | par. 13.6 |
+| La procura; il recesso; le promesse unilaterali | atti unilaterali | par. 13.7 |
+| Il gatto smarrito e i 1.000 € | la promessa al pubblico | par. 13.7 |
+| Il testamento; la rinuncia all'eredità; la diffida; la ricognizione di debito | altri atti unilaterali | par. 13.7 |
+| Dimissioni, recesso, diffida | atti recettizi | par. 13.7 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Il contratto come fonte delle obbligazioni | Cap. 9, par. 9.5 | presupposto |
+| Il contratto come acquisto derivativo | Cap. 8, par. 8.5 | presupposto |
+| Accordo, causa, oggetto | Cap. 14 | conseguenza |
+| Termine, condizione, procura | Cap. 16 | conseguenza |
+| Vizi della volontà, violenza | Capp. 17–18 | conseguenza |
+| Diffida ad adempiere, clausola penale, recesso | Cap. 19 | conseguenza |
+| La rinuncia all'eredità | Cap. 9, par. 9.7 | collegamento |
+
+### Schema riepilogativo
+
+```schema
+📝 CAP. 13 — IL CONTRATTO
+  1. Che cos'è
+    13.1 Fonte di obbligazioni e modo di acquisto
+    13.2 Art. 1321: accordo, parti, rapporto, patrimonialità
+  2. La libertà delle parti
+    13.3 Autonomia contrattuale (art. 1322)
+    13.4 Tipici e atipici; franchising e leasing
+    13.5 Norme generali per tutti (art. 1323)
+  3. Le classificazioni
+    13.6 Bilaterali e plurilaterali; scambio e comunione di scopo
+  4. Gli atti di una sola parte
+    13.7 Atti unilaterali, numero chiuso (art. 1987); art. 1324
+    13.8 Il negozio giuridico
+```
+
+### Da memorizzare
+
+1. ==Contratto = accordo di due o più parti per costituire, regolare o estinguere un rapporto giuridico patrimoniale (art. 1321).==
+2. Parte ≠ persona: i quattro fratelli sono una sola parte.
+3. Matrimonio e adozione non sono contratti: il rapporto non è patrimoniale.
+4. ==Autonomia contrattuale: se, con chi, quale tipo, quale contenuto; contratti atipici solo se meritevoli di tutela (art. 1322).==
+5. Le norme generali valgono per tutti i contratti (art. 1323).
+6. Due criteri: numero delle parti (bilaterali/plurilaterali) e funzione (scambio/comunione di scopo).
+7. ==Gli atti unilaterali sono a numero chiuso (art. 1987); i contratti no.==
+
+**Trappole:** parte ≠ persona · bilaterale/plurilaterale e scambio/comunione di scopo sono due criteri diversi · il testamento ≠ l'accettazione dell'eredità · il contratto è una specie del negozio giuridico, non il contrario · il leasing oggi ha una definizione di legge (punto 31).
+
+### Domande d'esame
+
+#### Domanda 1 — Come definisce il contratto l'art. 1321 c.c.?
+
+**Risposta:** Il contratto è l'accordo di due o più parti per costituire, regolare o estinguere tra loro un rapporto giuridico patrimoniale. Gli elementi sono quattro. L'accordo è l'incontro delle volontà, formate all'interno e manifestate all'esterno; se la volontà è viziata il contratto può essere annullato. Le parti sono centri di interessi, non persone: i quattro fratelli comproprietari che vendono la casa sono una sola parte. Il contratto può far nascere, regolare o far finire un rapporto. E il rapporto deve essere patrimoniale, anche se l'interesse può non esserlo, come per il biglietto del cinema: per questo matrimonio e adozione, rapporti soprattutto personali, non sono contratti ma negozi giuridici. [P1.01 pp. 63–65, 72]
+
+#### Domanda 2 — Che cos'è l'autonomia contrattuale?
+
+**Risposta:** È la libertà delle parti di decidere se concludere un contratto, con chi e con quale contenuto, entro i limiti dell'ordinamento. Ha un aspetto negativo, la libertà di non contrarre: nessuno può essere costretto, e la violenza fisica o morale può portare a nullità o annullabilità. E aspetti positivi: scegliere il tipo (compravendita o permuta); determinare il contenuto, con elementi necessari come l'oggetto e facoltativi come la clausola penale, il termine o la condizione, ma entro i limiti di legge, tanto che la vendita di cocaina non è tutelata; concludere contratti atipici. L'art. 1322 lo riassume: contenuto libero nei limiti di legge e contratti atipici ammessi se diretti a interessi meritevoli di tutela. [P1.01 pp. 65–68, 73]
+
+#### Domanda 3 — Che differenza c'è tra contratti tipici e atipici?
+
+**Risposta:** I tipici sono disciplinati dalla legge, come compravendita, mutuo, lavoro, società e permuta. Gli atipici non corrispondono a un tipo legale e sono ammessi se realizzano interessi meritevoli di tutela, valutati attraverso la causa, anche dal giudice: esempi sono leasing, factoring, catering e merchandising, nati nella pratica commerciale. Il franchising è nato atipico ed è stato poi regolato da una legge: l'imprenditore che apre un ristorante McDonald's resta autonomo ma entra nella rete del marchio, che gli fornisce insegna, prodotti, formazione. Per la disciplina di un atipico si usano le regole dei tipici simili, e per l'art. 1323 le norme generali valgono per tutti i contratti. [P1.01 pp. 65–67, 73]
+
+#### Domanda 4 — Che cosa sono i contratti plurilaterali con comunione di scopo?
+
+**Risposta:** I contratti sono bilaterali se hanno due parti, plurilaterali se ne hanno di più, contando le parti e non le persone. I bilaterali sono spesso di scambio, o sinallagmatici: nella compravendita ciascuno è creditore di una prestazione e debitore dell'altra. Nei plurilaterali, come società, associazione, consorzio e reti di imprese, le parti di solito collaborano per uno scopo comune: è la comunione di scopo, che può essere economica, come nella società, o ideale, come nell'associazione di lettori che versano 10 € l'anno per affittare una sede e scambiarsi libri. I criteri sono due e distinti: il numero delle parti e la funzione; esistono anche plurilaterali di scambio. [P1.01 pp. 68–69, 73]
+
+#### Domanda 5 — Che cosa sono gli atti unilaterali e in che cosa differiscono dal contratto?
+
+**Risposta:** Sono atti in cui basta la dichiarazione di una sola parte per produrre effetti, mentre il contratto richiede l'incontro di proposta e accettazione. Esempi: la procura, il recesso, il testamento (diverso dall'accettazione dell'eredità), la rinuncia all'eredità, la diffida ad adempiere, la ricognizione di debito, la promessa di pagamento e la promessa al pubblico, come la ricompensa di 1.000 € per chi ritrova il gatto. A differenza dei contratti sono a numero chiuso: per l'art. 1987 la promessa unilaterale obbliga solo nei casi previsti dalla legge. Possono essere recettizi, come dimissioni, recesso e diffida, che producono effetto quando arrivano al destinatario, o non recettizi. L'art. 1324 estende loro, se compatibili, le norme sui contratti, se sono atti tra vivi patrimoniali. [P1.01 pp. 69–72]
+
+#### Domanda 6 — Che cos'è il negozio giuridico?
+
+**Risposta:** È la categoria generale delle manifestazioni di volontà dirette a produrre effetti giuridici. Il contratto ne è una specie, caratterizzata dall'accordo di due o più parti su un rapporto patrimoniale; anche gli atti unilaterali sono negozi. Ci sono poi negozi che non sono contratti, come il matrimonio, che non ha natura patrimoniale nel senso dell'art. 1321. [P1.01 pp. 64, 72]
+
+## Cap. 14 — Gli elementi essenziali del contratto (I): accordo, causa, oggetto
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Elementi essenziali (art. 1325 c.c.) | Accordo, causa, oggetto e forma quando prescritta a pena di nullità; se mancano, il contratto è nullo. | par. 14.1 |
+| Proposta e accettazione | La dichiarazione con cui si offre di contrarre a certe condizioni e quella con cui l'altra parte aderisce. | par. 14.2 |
+| Concludere il contratto | Farlo nascere, non porvi fine. | par. 14.2 |
+| Comportamento concludente | Un comportamento che mostra la volontà di contrarre (salire sul treno). | par. 14.3 |
+| Responsabilità precontrattuale | La responsabilità di chi tratta in modo contrario alla buona fede, prima che il contratto sia concluso. | par. 14.5 |
+| Momento della conclusione (art. 1326 c.c.) | Il contratto è concluso quando il proponente ha conoscenza dell'accettazione. | par. 14.6 |
+| Controproposta | Un'accettazione che modifica le condizioni: vale come nuova proposta. | par. 14.6 |
+| Offerta al pubblico (art. 1336 c.c.) | Un'offerta a persone indeterminate che, con gli estremi essenziali, vale come proposta. | par. 14.7 |
+| Proposta irrevocabile (art. 1329 c.c.) | Una proposta che il proponente si impegna a tenere ferma per un certo tempo. | par. 14.8 |
+| Clausole vessatorie (art. 1341 c.c.) | Clausole particolarmente gravose nelle condizioni generali: servono un'approvazione specifica per iscritto. | par. 14.9 |
+| Causa | La funzione economico-sociale del contratto. | par. 14.10 |
+| Causa concreta | La funzione effettiva che il singolo contratto realizza nella situazione specifica. | par. 14.10 |
+| Oggetto | Il bene o il diritto trasferito, o la prestazione dovuta; deve essere possibile, lecito, determinato o determinabile (art. 1346). | par. 14.11 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Elementi essenziali | accordo · causa · oggetto · forma (se prescritta) | | par. 14.1 |
+| Manifestazione della volontà | espressa (voce, scritto, gesto) · tacita (comportamento concludente) | | par. 14.3 |
+| Conclusione | simultanea · per fasi successive | | par. 14.4 |
+| Responsabilità | precontrattuale · contrattuale | prima o dopo la conclusione | par. 14.5 |
+| Modi di conclusione | art. 1326 · art. 1333 · art. 1336 | conoscenza dell'accettazione, mancato rifiuto, offerta al pubblico | par. 14.6 e 14.7 |
+| Proposta | revocabile · irrevocabile | | par. 14.8 |
+| Limiti all'autonomia | contratti per adesione · obblighi di contrarre · prezzi imposti · norme imperative | | par. 14.9 |
+| Causa | astratta · concreta | il tipo o il singolo contratto | par. 14.10 |
+| Requisiti dell'oggetto | possibile (materialmente e giuridicamente) · lecito · determinato o determinabile | | par. 14.11 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1325 c.c. | i requisiti essenziali del contratto | par. 14.1 |
+| Art. 1326 c.c. | conclusione con la conoscenza dell'accettazione; termine, accettazione tardiva e difforme | par. 14.6 |
+| Art. 1328 c.c. | revoca della proposta e dell'accettazione; l'indennizzo | par. 14.8 |
+| Art. 1329 c.c. | la proposta irrevocabile | par. 14.8 |
+| Art. 1333 c.c. | contratto con obbligazioni del solo proponente: concluso se non c'è rifiuto | par. 14.7 |
+| Art. 1336 c.c. | l'offerta al pubblico vale come proposta | par. 14.7 |
+| Art. 1341 c.c. | condizioni generali; approvazione scritta delle clausole vessatorie | par. 14.9 |
+| Art. 1346 c.c. | i requisiti dell'oggetto | par. 14.11 |
+| D.Lgs. 206/2005 | il Codice del consumo | par. 14.9 |
+
+Solo nelle Note del tutor o nei *Da verificare*: artt. 1335, 1337, 1339, 1345, 1348, 1419, 1523, 2597 c.c.; artt. 33 e 36 Cod. consumo.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| La casa a 100.000 € | l'accordo come incontro di volontà | par. 14.2 |
+| L'asta; salire sul treno; la società di fatto | volontà espressa e tacita | par. 14.3 |
+| Il caffè al bar | la conclusione simultanea | par. 14.4 |
+| La doppia trattativa; la casa venduta a un altro | la responsabilità precontrattuale | par. 14.5 |
+| L'e-mail che non arriva; la raccomandata A/R e la PEC | la conoscenza dell'accettazione | par. 14.6 |
+| Il passaggio gratuito all'università | l'art. 1333 | par. 14.7 |
+| Il self-service | l'offerta al pubblico | par. 14.7 |
+| La merce già spedita | l'indennizzo per la revoca | par. 14.8 |
+| La proposta ferma per un mese | la proposta irrevocabile | par. 14.8 |
+| Il conto corrente, la polizza; il monopolio; l'RC auto; i pedaggi | i limiti all'autonomia | par. 14.9 |
+| Vendere casa; l'arma e l'omicidio | causa e motivi; il motivo illecito comune | par. 14.10 |
+| Comprare un bene già proprio | la causa concreta | par. 14.10 |
+| Leasing, locazione, vendita a rate | la funzione concreta e il rischio | par. 14.10 |
+| Il terreno su Marte; la Fontana di Trevi; la spiaggia; gli organi; la droga; le mele da raccogliere | i requisiti dell'oggetto | par. 14.11 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Definizione e autonomia contrattuale | Cap. 13 | presupposto |
+| Promessa al pubblico | Cap. 13, par. 13.7 | da non confondere con l'offerta al pubblico |
+| La forma | Cap. 15 | conseguenza: il quarto elemento |
+| Nullità, nullità parziale | Cap. 17 | conseguenza |
+| Vizi della volontà | Cap. 18 | conseguenza |
+| Responsabilità extracontrattuale | Cap. 20 | collegamento della responsabilità precontrattuale |
+| Spiagge demaniali | Cap. 6, par. 6.8 | collegamento |
+| Vendita a rate (punto 21) | Cap. 19 | collegamento |
+
+### Schema riepilogativo
+
+```schema
+🧩 CAP. 14 — ACCORDO, CAUSA, OGGETTO
+  1. Gli elementi essenziali
+    14.1 Accordo, causa, oggetto, forma (art. 1325); la nullità
+  2. L'accordo
+    14.2 Proposta e accettazione
+    14.3 Volontà espressa o tacita
+    14.4 Simultanea o per fasi; le trattative
+    14.5 Buona fede; responsabilità precontrattuale
+    14.6 Conoscenza dell'accettazione (art. 1326)
+    14.7 Artt. 1333 e 1336
+    14.8 Revoca; proposta irrevocabile
+    14.9 Limiti all'autonomia
+  3. La causa
+    14.10 Funzione; motivi; causa concreta
+  4. L'oggetto
+    14.11 Possibile, lecito, determinato o determinabile
+```
+
+### Da memorizzare
+
+1. ==Elementi essenziali: accordo, causa, oggetto, forma se prescritta (art. 1325); se mancano, nullità.==
+2. ==Il contratto è concluso quando il proponente conosce l'accettazione (art. 1326).==
+3. L'accettazione difforme è una controproposta; quella tardiva vale se il proponente avvisa subito.
+4. Buona fede anche nelle trattative: altrimenti responsabilità precontrattuale.
+5. Le clausole vessatorie richiedono l'approvazione specifica per iscritto (art. 1341).
+6. ==Causa = funzione economico-sociale; i motivi contano solo se illeciti e comuni.==
+7. ==Oggetto: possibile, lecito, determinato o determinabile (art. 1346).==
+
+**Trappole:** concludere = far nascere · offerta al pubblico ≠ promessa al pubblico · causa ≠ motivi · liceità dell'oggetto ≠ liceità della causa · oggetto ≠ contenuto · la firma del contratto non è l'approvazione delle clausole vessatorie.
+
+### Domande d'esame
+
+#### Domanda 1 — Quali sono gli elementi essenziali del contratto?
+
+**Risposta:** Per l'art. 1325 c.c. sono l'accordo delle parti, la causa, l'oggetto e la forma, quando è prescritta dalla legge a pena di nullità. Sono essenziali perché la loro mancanza, o certi loro vizi, rendono il contratto nullo: una delle conseguenze più gravi, perché il contratto non produce i suoi effetti e la nullità si può accertare anche molti anni dopo, per esempio dieci, mettendo in discussione gli effetti prodotti nel frattempo. [P1.01 p. 73]
+
+#### Domanda 2 — Come e quando si conclude un contratto?
+
+**Risposta:** Il contratto nasce dall'accordo: una parte fa una proposta, l'altra l'accetta; quando l'accettazione corrisponde alla proposta, il contratto si perfeziona, cioè si conclude, che vuol dire nasce. La volontà può essere espressa, a voce, per iscritto o con un gesto come all'asta, o tacita, con un comportamento concludente come salire sul treno. Il contratto può nascere subito, come il caffè al bar, o dopo trattative con proposte e controproposte. Per l'art. 1326 è concluso quando il proponente ha conoscenza dell'accettazione, non quando questa è inviata: se l'e-mail non arriva, non c'è contratto, e per questo si usano raccomandata A/R o PEC. L'accettazione deve arrivare nel termine; se è tardiva vale se il proponente avvisa subito; se cambia le condizioni è una controproposta. [P1.01 pp. 74–75]
+
+#### Domanda 3 — Che cos'è la responsabilità precontrattuale?
+
+**Risposta:** Durante le trattative le parti devono comportarsi secondo buona fede, cioè con correttezza reciproca, anche se il contratto non c'è ancora. Chi viola questo dovere ha una responsabilità precontrattuale, distinta da quella contrattuale, che nasce dall'inadempimento di un contratto concluso, e collegata ai principi della responsabilità extracontrattuale. Esempi: chi fa una proposta e intanto tratta con un altro, concludendo con lui senza correttezza verso il primo; chi, dopo aver creato un ragionevole affidamento sulla vendita della casa, la vende a un altro, mentre il primo magari ha già venduto la sua abitazione. [P1.01 pp. 74–75]
+
+#### Domanda 4 — Che cosa prevedono gli artt. 1328, 1329, 1333 e 1336 c.c.?
+
+**Risposta:** L'art. 1328: la proposta si revoca finché il contratto non è concluso, ma chi ha iniziato in buona fede l'esecuzione, per esempio spedendo la merce, va indennizzato; l'accettazione si revoca se la revoca arriva prima dell'accettazione. L'art. 1329: la proposta irrevocabile, ferma per un certo tempo, come un mese; la morte o l'incapacità del proponente non la fanno venir meno. L'art. 1333: nei contratti con obbligazioni del solo proponente, come il passaggio gratuito all'università, il contratto è concluso se il destinatario non rifiuta. L'art. 1336: l'offerta al pubblico con gli estremi essenziali, come nel self-service, vale come proposta; si revoca nella stessa forma. [P1.01 pp. 75–76]
+
+#### Domanda 5 — Quali limiti incontra l'autonomia contrattuale?
+
+**Risposta:** Nei contratti standard o per adesione, come quelli con banche e assicurazioni, il contenuto è predisposto da una parte: per l'art. 1341 le condizioni generali valgono se l'aderente le conosceva o doveva conoscerle, e le clausole vessatorie richiedono un'approvazione specifica per iscritto; tra professionista e consumatore si applica il Codice del consumo (D.Lgs. 206/2005). Ci sono poi obblighi di contrarre, per chi opera in monopolio legittimo o per l'assicurazione RC auto; prezzi imposti, come i pedaggi autostradali, che limitano entrambe le parti; e norme imperative, per cui la clausola contraria è nulla o sostituita automaticamente, e il vizio può colpire anche l'intero contratto. [P1.01 p. 77]
+
+#### Domanda 6 — Che cos'è la causa del contratto?
+
+**Risposta:** È la funzione economico-sociale del contratto: nella compravendita lo scambio di un bene contro un prezzo, qualunque sia il bene; nella permuta lo scambio di beni; nel mutuo il dare denaro o cose fungibili con l'obbligo di restituirne altrettante; nel lavoro l'attività contro la retribuzione. Si distingue dai motivi, le ragioni personali, che di regola sono irrilevanti; contano se il motivo è illecito e comune, come chi compra un'arma dicendo al venditore, consapevole, di voler commettere un omicidio. Nei contratti tipici la causa è riconosciuta dalla legge; negli atipici si verifica la meritevolezza. Anche nei tipici conta la causa concreta: comprare un bene che è già proprio può mancare della funzione di scambio. [P1.01 pp. 78–79]
+
+#### Domanda 7 — Quali requisiti deve avere l'oggetto del contratto?
+
+**Risposta:** L'oggetto è il bene o il diritto trasferito, o la prestazione dovuta; non va confuso con il contenuto, l'insieme di tutte le clausole. Per l'art. 1346 deve essere possibile, lecito e determinato o determinabile. Possibile materialmente: non si può vendere un terreno su Marte; e giuridicamente: non si possono vendere la Fontana di Trevi, una spiaggia demaniale o un organo, che si può solo donare nei casi previsti. Lecito: non la droga o il trasporto illecito di persone; e la liceità dell'oggetto è distinta da quella della causa. Determinato o determinabile con criteri già fissati, come le mele ancora da raccogliere. [P1.01 pp. 80–81]
+
+## Cap. 15 — Gli elementi essenziali del contratto (II): la forma
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Forma | Il modo in cui si manifesta la volontà contrattuale: orale, scritta, comportamento, gesto. | par. 15.1 |
+| Libertà delle forme | Se la legge non prescrive una forma, le parti scelgono quella che vogliono. | par. 15.1 |
+| Scrittura privata | Documento scritto e firmato dai privati, senza pubblico ufficiale. | par. 15.2 |
+| Scrittura privata autenticata | Documento dei privati con le firme autenticate da un pubblico ufficiale, che verifica l'identità. | par. 15.2 |
+| Atto pubblico | Documento redatto da un pubblico ufficiale, di solito il notaio, che ne controlla la legalità e ne risponde. | par. 15.2 |
+| Forma *ad substantiam* | Forma richiesta per la validità: se manca, il contratto è nullo. | par. 15.4 |
+| Forma *ad probationem* | Forma richiesta per la prova: se manca, il contratto può essere valido ma difficile da provare. | par. 15.4 |
+| Contratto preliminare | Il contratto che obbliga a concludere il contratto definitivo. | par. 15.5 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Forme | orale · scritta · comportamento concludente · gesto | | par. 15.1 |
+| Forme scritte | scrittura privata · scrittura privata autenticata · atto pubblico | chi scrive e chi interviene | par. 15.2 |
+| Forma delle società | atto pubblico (S.p.A., S.r.l., S.a.p.a.) · scrittura privata, autenticata per l'iscrizione (S.n.c., S.a.s.) | | par. 15.3 |
+| Funzione della forma | *ad substantiam* · *ad probationem* | validità o prova | par. 15.4 |
+| Art. 1350 (secondo la lezione) | proprietà di immobili · diritti reali immobiliari · locazioni oltre 9 anni · società e associazioni con immobili oltre 9 anni o a tempo indeterminato · altri atti di legge | | par. 15.5 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1350 c.c. | gli atti relativi a immobili che richiedono la forma scritta a pena di nullità | par. 15.5 |
+
+Solo nelle Note del tutor: artt. 782, 1351, 1392, 1615, 2725 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| L'asta e il cenno della mano | la forma può essere un gesto | par. 15.1 |
+| Il notaio e la cancelleria; la carta d'identità | la scrittura privata autenticata | par. 15.2 |
+| La clausola illegittima e la responsabilità del notaio | l'atto pubblico | par. 15.2 |
+| S.p.A., S.r.l., S.a.p.a.; S.n.c., S.a.s.; 500–600 € contro 2.000–5.000 € | la forma e le società | par. 15.3 |
+| La compravendita immobiliare, il rogito, la trascrizione, il preliminare | la forma per la validità | par. 15.4 e 15.5 |
+| La locazione dell'immobile alberghiero oltre nove anni | l'art. 1350 | par. 15.5 |
+| La procura; la donazione | la forma degli atti unilaterali | par. 15.6 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Elementi essenziali (art. 1325) | Cap. 14, par. 14.1 | presupposto |
+| Volontà espressa e tacita | Cap. 14, par. 14.3 | presupposto |
+| Diritti reali | Cap. 7 | collegamento |
+| La procura | Cap. 16 | conseguenza |
+| La nullità per difetto di forma | Cap. 17 | conseguenza |
+
+### Schema riepilogativo
+
+```schema
+✍️ CAP. 15 — LA FORMA
+  1. La regola
+    15.1 Libertà delle forme; essenziale solo se la legge la chiede
+  2. Le forme scritte
+    15.2 Scrittura privata, autenticata, atto pubblico
+    15.3 Le società: atto pubblico o autenticazione
+  3. Perché la legge chiede una forma
+    15.4 Ad substantiam (nullità) o ad probationem (prova)
+    15.5 Art. 1350: immobili, locazioni oltre 9 anni, società
+    15.6 Procura e donazione
+```
+
+### Da memorizzare
+
+1. ==La forma è essenziale solo quando la legge la richiede: altrimenti libertà delle forme.==
+2. Scrittura privata (i privati) · autenticata (firme verificate) · atto pubblico (redatto dal notaio, che risponde).
+3. S.p.A., S.r.l., S.a.p.a.: atto pubblico; S.n.c. e S.a.s.: scrittura privata, autenticata per l'iscrizione.
+4. ==Ad substantiam: se manca, nullità. Ad probationem: se manca, problema di prova.==
+5. Art. 1350: immobili, diritti reali immobiliari, locazioni oltre nove anni, società e associazioni con immobili.
+6. Il preliminare obbliga a concludere il definitivo, non trasferisce la proprietà.
+7. La procura ha la forma dell'atto da compiere; la donazione richiede il notaio.
+
+**Trappole:** validità ≠ prova · il preliminare non trasferisce la proprietà · locazione ≠ affitto · la scrittura privata autenticata non è un atto pubblico: il notaio autentica solo le firme.
+
+### Domande d'esame
+
+#### Domanda 1 — Che cos'è la forma del contratto e quando è essenziale?
+
+**Risposta:** La forma è il modo in cui si manifesta la volontà contrattuale: può essere orale, scritta, un comportamento concludente o un gesto, come il cenno della mano all'asta. Vale il principio della libertà delle forme: se la legge non prescrive una forma, le parti scelgono quella più comoda. La forma è un elemento essenziale solo quando la legge la richiede espressamente. La forma orale è comoda ma rischiosa, perché è difficile provare l'esistenza e il contenuto del contratto. [P1.01 pp. 84–85]
+
+#### Domanda 2 — Che differenza c'è tra scrittura privata, scrittura privata autenticata e atto pubblico?
+
+**Risposta:** La scrittura privata è scritta e firmata dai privati, senza pubblico ufficiale. Nella scrittura privata autenticata il contenuto resta dei privati, ma un pubblico ufficiale, di solito il notaio o, nei casi previsti, chi opera in cancelleria, autentica le firme verificando l'identità di chi firma. L'atto pubblico è redatto da un pubblico ufficiale, normalmente il notaio: le parti indicano i contenuti, ma il notaio cura la redazione, controlla liceità e legittimità e risponde dei danni se redige un atto illegittimo. Per le società di capitali serve l'atto pubblico; per S.n.c. e S.a.s. basta una scrittura privata, ma per l'iscrizione nel registro delle imprese servono le firme autenticate, con costi molto diversi. [P1.01 pp. 84–85]
+
+#### Domanda 3 — Che differenza c'è tra forma ad substantiam e ad probationem?
+
+**Risposta:** La forma ad substantiam è richiesta per la validità: è un elemento essenziale e, se manca, il contratto è nullo, come nei contratti che trasferiscono la proprietà di immobili. La forma ad probationem è richiesta solo per la prova: se manca, il contratto può essere valido, ma è difficile dimostrarne l'esistenza e il contenuto; possono esserci anche problemi per l'iscrizione nei registri e per la pubblicità e l'opponibilità ai terzi. Non bisogna confondere la validità del contratto con la possibilità di provarlo. [P1.01 pp. 85–86]
+
+#### Domanda 4 — Quali atti richiedono la forma scritta secondo l'art. 1350?
+
+**Risposta:** L'art. 1350 elenca atti relativi agli immobili per cui serve la forma scritta a pena di nullità. Il professore ricorda: i contratti che trasferiscono la proprietà di immobili, per cui nella pratica si fa il rogito notarile e la trascrizione, eventualmente dopo un preliminare che obbliga a concludere il definitivo; i contratti che costituiscono, modificano o trasferiscono diritti reali immobiliari, come la superficie; le locazioni di immobili oltre nove anni, per esempio di un immobile alberghiero, ricordando che l'affitto riguarda i beni produttivi; i contratti di società e associazione che danno il godimento di immobili oltre nove anni o a tempo indeterminato; e gli altri atti indicati dalla legge. Anche atti unilaterali richiedono una forma: la procura quella dell'atto da compiere, la donazione la forma solenne con il notaio. [P1.01 pp. 86–87]
+
+## Cap. 16 — Efficacia del contratto, elementi accidentali e rappresentanza
+
+### Definizioni da ripetere all'orale
+
+Le definizioni da saper dire con parole tue, con il paragrafo in cui sono spiegate.
+
+| Termine | Definizione | Dove |
+|---|---|---|
+| Forza di legge (art. 1372 c.c.) | Il contratto vincola le parti come una legge e non produce effetti verso i terzi. | par. 16.1 |
+| Promessa del fatto del terzo | Chi promette il fatto di un terzo deve indennizzare l'altro contraente se il terzo non lo compie. | par. 16.1 |
+| Elementi accidentali | Clausole facoltative, come termine e condizione, che incidono sugli effetti ma non sulla validità. | par. 16.2 |
+| Termine | Data futura e certa da cui il contratto comincia o cessa di produrre effetti. | par. 16.3 |
+| Condizione (art. 1353 c.c.) | Evento futuro e incerto da cui dipende l'efficacia o la risoluzione del contratto. | par. 16.4 |
+| Condizione meramente potestativa (art. 1355 c.c.) | Dipende dal puro arbitrio di una parte; se sospensiva, rende nullo il contratto. | par. 16.4 |
+| Aspettativa | La posizione tutelata di chi attende l'evento in pendenza della condizione. | par. 16.4 |
+| Rappresentanza | Agire in nome e per conto di un altro, con effetti diretti nel suo patrimonio. | par. 16.5 |
+| Mandato | Contratto che regola i rapporti interni tra mandante e mandatario. | par. 16.6 |
+| Procura | Atto unilaterale che dà il potere di spendere il nome del rappresentato verso i terzi. | par. 16.6 |
+| Conflitto d'interessi | Il rappresentante persegue un interesse proprio o di terzi contrario al rappresentato: contratto annullabile se il terzo lo conosceva o poteva riconoscerlo. | par. 16.8 |
+| *Falsus procurator* | Chi agisce come rappresentante senza poteri o oltre i poteri: contratto inefficace, salvo ratifica. | par. 16.9 |
+| Ratifica | L'approvazione successiva del rappresentato, nella forma del contratto, con effetto *ex tunc*. | par. 16.9 |
+
+### Classificazioni
+
+Le distinzioni da saper elencare complete.
+
+| Classificazione | Elementi | Criterio | Dove |
+|---|---|---|---|
+| Elementi del contratto | essenziali · accidentali | se mancano, il contratto è valido? | par. 16.2 |
+| Termine | iniziale · finale | inizio o fine degli effetti | par. 16.3 |
+| Condizione per la funzione | sospensiva · risolutiva | sospende o fa cessare gli effetti | par. 16.4 |
+| Condizione per l'evento | casuale · potestativa · meramente potestativa | da chi dipende l'evento | par. 16.4 |
+| Vizi della condizione | illecita (sempre nullità) · impossibile (nullità se sospensiva; non scritta se risolutiva) | | par. 16.4 |
+| Rappresentanza | legale · giudiziale · organica · volontaria | da dove nasce il potere | par. 16.5 |
+| Procura | generale · speciale | quanti atti | par. 16.6 |
+| Mandato | con rappresentanza · senza rappresentanza | c'è o no la procura | par. 16.7 |
+| Patologie della rappresentanza | conflitto d'interessi · *falsus procurator* | | par. 16.8 e 16.9 |
+
+### Norme richiamate a lezione
+
+Gli articoli che il professore cita in queste pagine, con il loro contenuto secondo la lezione.
+
+| Norma | Che cosa stabilisce secondo la lezione | Dove |
+|---|---|---|
+| Art. 1353 c.c. | la condizione | par. 16.4 |
+| Art. 1355 c.c. | la condizione sospensiva meramente potestativa rende nullo il contratto | par. 16.4 |
+| Art. 1358 c.c. | buona fede in pendenza della condizione | par. 16.4 |
+| Art. 1372 c.c. | forza di legge tra le parti; nessun effetto verso i terzi | par. 16.1 |
+| Art. 1396 c.c. | la revoca della procura non è opponibile ai terzi se non portata a loro conoscenza | par. 16.10 |
+
+Solo nelle Note del tutor o nei *Da verificare*: artt. 1354, 1387, 1388, 1394, 1398, 1399, 1703, 1704, 1705 c.c.
+
+### Esempi del professore
+
+Gli esempi della lezione, in breve.
+
+| Esempio | Che cosa insegna | Dove |
+|---|---|---|
+| La promessa del fatto del terzo | il contratto non vincola i terzi; l'indennizzo | par. 16.1 |
+| La locazione dal 1° gennaio 2027 al 30 giugno 2027 | termine iniziale e finale | par. 16.3 |
+| Il trasferimento di lavoro del conduttore | condizione sospensiva e risolutiva | par. 16.4 |
+| «Quando ne avrò voglia» | la condizione meramente potestativa | par. 16.4 |
+| La religione, il matrimonio; Marte, la Fontana di Trevi | condizione illecita e impossibile | par. 16.4 |
+| I genitori, il tutore, gli amministratori | i tipi di rappresentanza | par. 16.5 |
+| L'acquisto di un immobile in uno o due passaggi | mandato con e senza rappresentanza | par. 16.7 |
+| L'immobile fatiscente del coniuge | il conflitto d'interessi | par. 16.8 |
+| L'auto di lusso con l'appartamento | il *falsus procurator* | par. 16.9 |
+| Il Registro delle imprese | l'opponibilità della revoca per gli imprenditori | par. 16.10 |
+
+### Collegamenti con gli altri capitoli
+
+Dove ritrovi questi concetti.
+
+| Concetto | Dove torna | Legame |
+|---|---|---|
+| Rappresentanza legale, tutore, curatore | Cap. 5, par. 5.3 e 5.5 | presupposto |
+| La procura come atto unilaterale | Cap. 13, par. 13.7 | presupposto |
+| La forma della procura | Cap. 15, par. 15.6 | presupposto |
+| Responsabilità precontrattuale | Cap. 14, par. 14.5 | collegamento con il *falsus procurator* |
+| Annullabilità per conflitto d'interessi | Cap. 18 | conseguenza |
+| Nullità | Cap. 17 | conseguenza (condizioni illecite e impossibili) |
+
+### Schema riepilogativo
+
+```schema
+🖋️ CAP. 16 — EFFETTI, ELEMENTI ACCIDENTALI, RAPPRESENTANZA
+  1. Gli effetti
+    16.1 Forza di legge tra le parti (art. 1372); il fatto del terzo
+  2. Gli elementi accidentali
+    16.2 Essenziali e accidentali
+    16.3 Termine iniziale e finale
+    16.4 Condizione: sospensiva, risolutiva; vizi; pendenza
+  3. La rappresentanza
+    16.5 Legale, giudiziale, organica, volontaria
+    16.6 Mandato e procura
+    16.7 Mandato con e senza rappresentanza
+    16.8 Conflitto d'interessi: annullabilità
+    16.9 Falsus procurator: inefficacia, ratifica
+    16.10 Revoca della procura (art. 1396)
+```
+
+### Da memorizzare
+
+1. ==Il contratto ha forza di legge tra le parti e non produce effetti verso i terzi (art. 1372).==
+2. Termine = evento futuro e certo; condizione = evento futuro e incerto.
+3. Condizione illecita: sempre nullità. Impossibile: nullità se sospensiva, non scritta se risolutiva.
+4. La condizione sospensiva meramente potestativa rende nullo il contratto (art. 1355).
+5. ==Mandato = rapporto interno; procura = potere verso i terzi.==
+6. Conflitto d'interessi: annullabile se il terzo conosceva o poteva riconoscere il conflitto.
+7. ==Falsus procurator: contratto inefficace, salvo ratifica ex tunc; il terzo chiede i danni al falso rappresentante.==
+
+**Trappole:** termine ≠ condizione · conflitto d'interessi (annullabile) ≠ falsus procurator (inefficace) · il potere di rappresentanza nasce dalla procura (punto 18) · la revoca della procura non vale verso i terzi che non la conoscono.
+
+### Domande d'esame
+
+#### Domanda 1 — Quali effetti produce il contratto e verso chi?
+
+**Risposta:** Per l'art. 1372 c.c. il contratto valido ha forza di legge tra le parti e non produce effetti verso i terzi. Lo conferma la promessa dell'obbligazione o del fatto del terzo: chi promette che un terzo eseguirà una prestazione non vincola il terzo, ma se il terzo rifiuta deve indennizzare l'altro contraente. Le parti possono poi incidere sulla produzione o sulla durata degli effetti con gli elementi accidentali, termine e condizione, la cui assenza non tocca la validità. [P1.01 p. 81]
+
+#### Domanda 2 — Che differenza c'è tra termine e condizione?
+
+**Risposta:** Il termine è una data futura e certa: iniziale, da cui il contratto comincia a produrre effetti, come la locazione dal 1° gennaio 2027, o finale, quando cessa, come al 30 giugno 2027. La condizione (art. 1353) è un evento futuro e incerto: sospensiva, se gli effetti sono sospesi finché l'evento non si verifica (la locazione vale se il conduttore viene trasferito), o risolutiva, se gli effetti cessano quando si verifica (la locazione si scioglie con il trasferimento). [P1.01 pp. 81–82]
+
+#### Domanda 3 — Quali tipi e quali vizi della condizione conosci?
+
+**Risposta:** Per la natura dell'evento la condizione è casuale, se dipende da fattori esterni o da terzi; potestativa, se dipende dalla volontà di una parte; meramente potestativa, se dipende dal puro arbitrio, come «quando ne avrò voglia»: per l'art. 1355, se è sospensiva rende nullo il contratto, perché manca la volontà di vincolarsi. La condizione illecita, contraria a norme imperative, ordine pubblico o buon costume, come subordinare la vendita all'adesione a una religione, rende sempre nullo il contratto. Quella impossibile, come la vendita della Fontana di Trevi, lo rende nullo se è sospensiva; se è risolutiva si considera non scritta. In pendenza della condizione le parti hanno un'aspettativa tutelata, possono fare atti conservativi e devono comportarsi secondo buona fede (art. 1358). [P1.01 p. 82]
+
+#### Domanda 4 — Che differenza c'è tra mandato e procura?
+
+**Risposta:** La rappresentanza è agire in nome e per conto di un altro, con effetti diretti nel suo patrimonio; può essere legale, giudiziale, organica o volontaria. Nella volontaria il mandato è un contratto bilaterale che regola i rapporti interni tra mandante e mandatario: obblighi, compensi, istruzioni. La procura è un atto unilaterale, che il rappresentante può rifiutare, con cui il rappresentato gli dà il potere di spendere il suo nome verso i terzi (contemplatio domini); deve avere la forma del contratto da concludere e può essere generale o speciale. Con mandato e procura c'è il mandato con rappresentanza: gli effetti vanno subito al rappresentato. Con il solo mandato il mandatario agisce in nome proprio: l'immobile passa prima a lui e poi al mandante, in due passaggi. [P1.01 pp. 82–83]
+
+#### Domanda 5 — Che cosa succede se il rappresentante è in conflitto d'interessi o agisce senza poteri?
+
+**Risposta:** Se il rappresentante persegue un interesse proprio o di terzi contrario al rappresentato, come comprare per lui a un prezzo sproporzionato l'immobile fatiscente del proprio coniuge, il contratto è annullabile su istanza del rappresentato, se il conflitto era conosciuto o riconoscibile dal terzo. Se invece agisce senza procura o oltre i poteri, come il mandatario che compra anche un'auto di lusso, è un falsus procurator: il contratto è inefficace verso il rappresentato e verso di lui, e il terzo non può pretendere l'adempimento da nessuno. Il rappresentato può ratificarlo, nella stessa forma del contratto, con effetto ex tunc; altrimenti il terzo che ha confidato senza colpa chiede il risarcimento al falso rappresentante, con una responsabilità assimilata a quella precontrattuale. [P1.01 p. 83]
+
+#### Domanda 6 — Si può revocare una procura?
+
+**Risposta:** Sì, la procura è sempre revocabile o modificabile da chi l'ha rilasciata. Ma la revoca e la modifica sono opponibili ai terzi solo se portate a loro conoscenza con mezzi idonei; altrimenti, per l'art. 1396, non sono opponibili, salvo provare che i terzi ne erano comunque a conoscenza quando hanno concluso il contratto. Per gli imprenditori commerciali i poteri di rappresentanza e i loro limiti si rendono pubblici con l'iscrizione nel Registro delle imprese. [P1.01 pp. 83–84]

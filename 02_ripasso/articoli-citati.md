@@ -24,6 +24,52 @@ Due elenchi separati, per non confondere ciò che il professore ha detto con ci�
 | Art. 814 c.c. | le energie naturali con valore economico sono beni mobili | Cap. 6, par. 6.1 | p. 18 |
 | Art. 816 c.c. | universalità di mobili: più cose dello stesso proprietario con destinazione unitaria | Cap. 6, par. 6.4 | p. 19 |
 | Art. 817 c.c. | pertinenze: cose destinate in modo durevole al servizio o all'ornamento di un'altra | Cap. 6, par. 6.5 | p. 20 |
+| Art. 832 c.c. | proprietà: godere e disporre delle cose in modo pieno ed esclusivo, nei limiti dell'ordinamento | Cap. 7, par. 7.2 | p. 22 |
+| Art. 833 c.c. | divieto degli atti emulativi: atti che hanno il solo scopo di nuocere o recare molestia ad altri | Cap. 7, par. 7.3 | p. 23 |
+| Art. 922 c.c. | l'elenco dei modi di acquisto della proprietà | Cap. 8, par. 8.5 | p. 28 |
+| Art. 923 c.c. | occupazione delle cose mobili di nessuno, anche animali di caccia e pesca | Cap. 8, par. 8.6 | p. 29 |
+| Art. 934 c.c. | piantagioni, costruzioni e opere sopra o sotto il suolo appartengono al proprietario del suolo | Cap. 8, par. 8.7 | p. 30 |
+| Art. 1140 c.c. | il possesso: potere sulla cosa che corrisponde all'esercizio della proprietà o di altro diritto reale | Cap. 8, par. 8.1 | p. 25 |
+| Art. 1153 c.c. | possesso vale titolo: beni mobili, buona fede alla consegna, titolo idoneo | Cap. 8, par. 8.8 | pp. 26, 31 |
+| Art. 1158 c.c. | usucapione di immobili e diritti reali di godimento con 20 anni di possesso continuato | Cap. 8, par. 8.9 | p. 32 |
+| Art. 752 c.c. | i coeredi contribuiscono ai debiti ereditari in proporzione alle quote, salvo diversa disposizione del testatore | Cap. 9, par. 9.6 | p. 36 |
+| Art. 1173 c.c. | fonti delle obbligazioni: contratto, fatto illecito, ogni altro atto o fatto idoneo | Cap. 9, par. 9.5 | pp. 38, 62 |
+| Art. 1174 c.c. | prestazione suscettibile di valutazione economica; interesse del creditore anche non patrimoniale | Cap. 9, par. 9.4 | p. 34 |
+| Art. 1292 c.c. | obbligazione solidale: ciascuno può essere costretto per l'intero; l'adempimento di uno libera tutti | Cap. 9, par. 9.6 | p. 36 |
+| Art. 1314 c.c. | obbligazioni divisibili non solidali: ciascuno chiede o deve solo la sua parte | Cap. 9, par. 9.6 | p. 34 |
+| Art. 1175 c.c. | debitore e creditore si comportano secondo correttezza | Cap. 10, par. 10.2 | p. 38 |
+| Art. 1176 c.c. | diligenza del buon padre di famiglia; diligenza professionale secondo la natura dell'attività | Cap. 10, par. 10.3 | p. 39 |
+| Art. 1183 c.c. | senza termine la prestazione si può esigere subito; se serve un termine e manca, lo fissa il giudice | Cap. 10, par. 10.6 | p. 42 |
+| Art. 1189 c.c. | il pagamento in buona fede al creditore apparente libera il debitore | Cap. 10, par. 10.9 | pp. 43–44 |
+| Art. 1197 c.c. | prestazione in luogo dell'adempimento: libera solo con il consenso del creditore, quando è eseguita | Cap. 10, par. 10.10 | p. 44 |
+| Art. 1218 c.c. | il debitore inadempiente risarcisce, se non prova l'impossibilità per causa a lui non imputabile | Cap. 11, par. 11.3 | p. 45 |
+| Artt. 1206 ss. c.c. | la mora del creditore | Cap. 12, par. 12.9 | p. 59 |
+| Art. 1207 c.c. | effetti della mora del creditore: rischio, interessi e frutti, danni, spese di custodia | Cap. 12, par. 12.10 | p. 60 |
+| Art. 1219 c.c. | costituzione in mora del debitore con intimazione scritta | Cap. 12, par. 12.1 | p. 51 |
+| Art. 1221 c.c. | il debitore in mora non è liberato dall'impossibilità sopravvenuta, salvo che la cosa sarebbe perita comunque | Cap. 12, par. 12.2 | p. 52 |
+| Art. 1223 c.c. | danno emergente e lucro cessante, se conseguenza immediata e diretta | Cap. 12, par. 12.5–12.6 | pp. 53–55 |
+| Art. 1225 c.c. | senza dolo, si risarcisce solo il danno prevedibile quando è nata l'obbligazione | Cap. 12, par. 12.7 | pp. 56–57 |
+| Art. 1226 c.c. | liquidazione equitativa del danno non provato nel preciso ammontare | Cap. 12, par. 12.11 | p. 61 |
+| Art. 1321 c.c. | definizione di contratto | Cap. 13, par. 13.2 | pp. 63, 72 |
+| Art. 1322 c.c. | autonomia contrattuale; contratti atipici meritevoli di tutela | Cap. 13, par. 13.3 | pp. 67–68 |
+| Art. 1323 c.c. | le norme generali valgono per tutti i contratti, anche atipici | Cap. 13, par. 13.5 | p. 73 |
+| Art. 1324 c.c. | norme sui contratti applicabili agli atti unilaterali tra vivi patrimoniali | Cap. 13, par. 13.7 | p. 72 |
+| Art. 1987 c.c. | la promessa unilaterale obbliga solo nei casi previsti dalla legge | Cap. 13, par. 13.7 | p. 71 |
+| Art. 1325 c.c. | requisiti essenziali: accordo, causa, oggetto, forma se prescritta | Cap. 14, par. 14.1 | p. 73 |
+| Art. 1326 c.c. | il contratto è concluso quando il proponente conosce l'accettazione | Cap. 14, par. 14.6 | p. 75 |
+| Art. 1328 c.c. | revoca della proposta (indennizzo a chi ha iniziato l'esecuzione) e dell'accettazione | Cap. 14, par. 14.8 | p. 76 |
+| Art. 1329 c.c. | proposta irrevocabile | Cap. 14, par. 14.8 | p. 76 |
+| Art. 1333 c.c. | contratto con obbligazioni del solo proponente: concluso senza rifiuto | Cap. 14, par. 14.7 | pp. 75–76 |
+| Art. 1336 c.c. | offerta al pubblico come proposta | Cap. 14, par. 14.7 | p. 76 |
+| Art. 1341 c.c. | condizioni generali di contratto; approvazione scritta delle clausole vessatorie | Cap. 14, par. 14.9 | p. 77 |
+| Art. 1346 c.c. | oggetto possibile, lecito, determinato o determinabile | Cap. 14, par. 14.11 | p. 80 |
+| D.Lgs. 206/2005 | Codice del consumo | Cap. 14, par. 14.9 | p. 77 |
+| Art. 1350 c.c. | atti relativi a immobili che richiedono la forma scritta a pena di nullità | Cap. 15, par. 15.5 | p. 86 |
+| Art. 1353 c.c. | la condizione: evento futuro e incerto | Cap. 16, par. 16.4 | p. 82 |
+| Art. 1355 c.c. | la condizione sospensiva meramente potestativa rende nullo il contratto | Cap. 16, par. 16.4 | p. 82 |
+| Art. 1358 c.c. | buona fede in pendenza della condizione | Cap. 16, par. 16.4 | p. 82 |
+| Art. 1372 c.c. | il contratto ha forza di legge tra le parti e non produce effetti verso i terzi | Cap. 16, par. 16.1 | p. 81 |
+| Art. 1396 c.c. | la revoca della procura non è opponibile ai terzi se non portata a loro conoscenza | Cap. 16, par. 16.10 | p. 83 |
 
 **Cap. 5:** nelle pp. 16–17 il professore non cita numeri di articolo (gli articoli sono nelle Note del tutor, parte B).
 
@@ -34,7 +80,7 @@ Due elenchi separati, per non confondere ciò che il professore ha detto con ci�
 - artt. 1325 e 1418 c.c. (Capp. 14 e 17);
 - art. 3 Cost. (Cap. 4).
 
-**Cap. 2:** il Cap. 2 nomina anche l'art. 832 c.c. (definizione della proprietà), che il professore cita a p. 22: entrerà qui con il Cap. 7.
+**Cap. 2:** il Cap. 2 nomina anche l'art. 832 c.c. (definizione della proprietà), che il professore cita a p. 22: è nella tabella con il Cap. 7.
 
 ## B. Norme aggiunte dal tutor (fuori dalle lezioni)
 
@@ -95,3 +141,40 @@ Due elenchi separati, per non confondere ciò che il professore ha detto con ci�
 | Dir. (UE) 2024/1799; D.Lgs. 176/2026 | diritto alla riparazione, in vigore in Italia dal 22 ottobre 2026 | Cap. 6, par. 6.7 | 10/11/2026 |
 | Artt. 822, 823, 826 c.c. | demanio pubblico (spiaggia, beni culturali, musei), inalienabile; patrimonio indisponibile (foreste) | Cap. 6, par. 6.8 | 10/11/2026 |
 | D.L. 131/2024 (L. 166/2024); Cons. Stato 6539/2026 | concessioni balneari prorogate al 30/9/2027, gare entro il 30/6/2027; i Comuni possono anticiparle | Cap. 6, par. 6.8 | 10/11/2026 |
+| Art. 42 Cost. | la proprietà è pubblica o privata; quella privata è garantita dalla legge, con limiti per la funzione sociale; espropriazione con indennizzo | Cap. 7, par. 7.1 | 30/11/2026 |
+| Art. 952 c.c. | superficie: costruire sopra il suolo di un altro e acquistare la proprietà della costruzione | Cap. 7, par. 7.4 | 30/11/2026 |
+| Art. 979 c.c. | l'usufrutto non può durare più della vita dell'usufruttuario; per le persone giuridiche al massimo 30 anni | Cap. 7, par. 7.4 | 30/11/2026 |
+| Artt. 1021, 1022, 1024 c.c. | uso e abitazione per i bisogni del titolare e della famiglia; non si possono cedere né dare in locazione | Cap. 7, par. 7.4 | 30/11/2026 |
+| Artt. 1027, 1051 c.c. | servitù: peso su un fondo per l'utilità di un altro fondo; passaggio per il fondo intercluso | Cap. 7, par. 7.4 | 30/11/2026 |
+| Art. 1599 c.c. | la locazione vale contro chi compra se ha data certa anteriore; se non trascritta, per immobili al massimo nove anni | Cap. 7, par. 7.6 | 30/11/2026 |
+| Art. 1168 c.c. | azione di reintegrazione: chi è privato del possesso con violenza o di nascosto può chiederlo indietro entro un anno | Cap. 8, par. 8.3 | 30/11/2026 |
+| Artt. 927, 929, 930, 932 c.c. | cose ritrovate (sindaco, un anno, premio di un decimo); il tesoro, metà a chi lo trova e metà al proprietario del fondo | Cap. 8, par. 8.6 | 30/11/2026 |
+| Artt. 1159, 1161, 1163 c.c. | usucapione abbreviata di 10 anni; mobili 10 anni in buona fede, 20 in mala fede; possesso violento o clandestino | Cap. 8, par. 8.9 | 30/11/2026 |
+| Artt. 1294, 1299 c.c. | condebitori in solido salvo diversa legge o titolo; regresso e ripartizione della quota dell'insolvente | Cap. 9, par. 9.6 | 30/11/2026 |
+| Art. 754 c.c. | gli eredi pagano i debiti ereditari ai creditori in proporzione alla quota | Cap. 9, par. 9.6 | 30/11/2026 |
+| Artt. 490, 524 c.c. | beneficio d'inventario (debiti entro il valore dei beni ricevuti); i creditori del rinunciante possono accettare al suo posto entro 5 anni | Cap. 9, par. 9.7 | 30/11/2026 |
+| Art. 2236 c.c. | problemi tecnici di speciale difficoltà: il professionista risponde solo per dolo o colpa grave | Cap. 10, par. 10.5 | 30/11/2026 |
+| Artt. 1181, 1182, 1184 c.c. | adempimento parziale rifiutabile; luogo dell'adempimento; termine presunto a favore del debitore | Cap. 10, par. 10.6 | 30/11/2026 |
+| Art. 1180 c.c. | adempimento del terzo, anche contro la volontà del creditore se non ha interesse alla prestazione personale | Cap. 10, par. 10.7 | 30/11/2026 |
+| Art. 1190 c.c. | il pagamento al creditore incapace libera solo se è andato a suo vantaggio | Cap. 10, par. 10.8 | 30/11/2026 |
+| Art. 2559 c.c. | crediti dell'azienda ceduta: effetto verso i terzi dall'iscrizione; il debitore che paga in buona fede l'alienante è liberato | Cap. 10, par. 10.9 | 30/11/2026 |
+| Artt. 1228, 1256 c.c. | il debitore risponde dei fatti dolosi o colposi degli ausiliari; impossibilità definitiva (estingue) e temporanea | Cap. 11, par. 11.4 | 30/11/2026 |
+| Artt. 1219 c. 2, 1222 c.c. | i casi di mora senza intimazione; le obbligazioni di non fare | Cap. 12, par. 12.3 | 30/11/2026 |
+| Art. 1227 c.c. | concorso del fatto colposo del creditore: risarcimento diminuito; non dovuto per i danni evitabili | Cap. 12, par. 12.8 | 30/11/2026 |
+| L. 6 maggio 2004, n. 129 | disciplina dell'affiliazione commerciale (franchising) | Cap. 13, par. 13.4 | 30/11/2026 |
+| L. 4 agosto 2017, n. 124, art. 1, c. 136 | definizione di legge della locazione finanziaria (leasing) (punto 31) | Cap. 13, par. 13.4 | 30/11/2026 |
+| Artt. 1334, 1988, 1989 c.c. | atti recettizi; promessa di pagamento e ricognizione di debito; promessa al pubblico | Cap. 13, par. 13.7 | 30/11/2026 |
+| Art. 1337 c.c. | buona fede nelle trattative | Cap. 14, par. 14.5 | 30/11/2026 |
+| Art. 1335 c.c. | presunzione di conoscenza delle dichiarazioni arrivate all'indirizzo del destinatario | Cap. 14, par. 14.6 | 30/11/2026 |
+| Artt. 33, 36 Cod. consumo | clausole vessatorie (significativo squilibrio), nulle solo a vantaggio del consumatore | Cap. 14, par. 14.9 | 30/11/2026 |
+| Artt. 1339, 1419, 2597 c.c. | inserzione automatica di clausole e prezzi; nullità parziale e sostituzione; obbligo di contrattare del monopolista | Cap. 14, par. 14.9 | 30/11/2026 |
+| Art. 1345 c.c. | motivo illecito comune ed esclusivo | Cap. 14, par. 14.10 | 30/11/2026 |
+| Art. 1348 c.c. | cose future | Cap. 14, par. 14.11 | 30/11/2026 |
+| Art. 2725 c.c. | se il contratto va provato per iscritto o la forma scritta è richiesta a pena di nullità, niente prova per testimoni | Cap. 15, par. 15.4 | 30/11/2026 |
+| Artt. 1350 (i 13 numeri), 1351, 1615 c.c. | elenco completo; il preliminare nella stessa forma del definitivo; l'affitto di cose produttive | Cap. 15, par. 15.5 | 30/11/2026 |
+| Artt. 1392, 782 c.c. | la procura nella forma del contratto da concludere; la donazione per atto pubblico | Cap. 15, par. 15.6 | 30/11/2026 |
+| Art. 1354 c.c. | condizione illecita (nullità) e impossibile (nullità se sospensiva, non apposta se risolutiva) | Cap. 16, par. 16.4 | 30/11/2026 |
+| Artt. 1703, 1388 c.c. | il mandato; gli effetti diretti del contratto concluso dal rappresentante | Cap. 16, par. 16.6 | 30/11/2026 |
+| Art. 1705 c.c. | mandato senza rappresentanza: il mandatario acquista diritti e obblighi; i terzi non hanno rapporti con il mandante | Cap. 16, par. 16.7 | 30/11/2026 |
+| Art. 1394 c.c. | conflitto d'interessi: annullabile se conosciuto o riconoscibile dal terzo | Cap. 16, par. 16.8 | 30/11/2026 |
+| Artt. 1398, 1399 c.c. | responsabilità del falsus procurator; la ratifica (forma, retroattività, terzi) | Cap. 16, par. 16.9 | 30/11/2026 |
